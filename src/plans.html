@@ -1,99 +1,10 @@
 <!doctype html>
-<html lang="en">
-  @@include('html/head.html', { "title":"ScroogeFrog Subscription plans" })
+<html lang="{{lang}}">
+  @@include('html/head.html', { "title":"{{t:plans.meta.title}}" })
 
   <body>
     <div class="wrapper">
-      <header class="header" data-da=".page, 992, 0">
-        <div class="header__top top-header" data-lp>
-          <div class="top-header__container">
-            <a class="top-header__descr" href="#offer"
-              >USE YOUR AD BUDGET MORE WISELY</a
-            >
-          </div>
-        </div>
-        <div class="header__bottom bottom-header" data-lp>
-          <div class="bottom-header__container">
-            <div class="bottom-header__wrapper" data-spollers>
-              <a class="bottom-header__logo" href="/">
-                <img
-                  src="@img/logo.svg"
-                  width="192"
-                  height="43"
-                  alt="ScroogeFrog AI Antifraud logotype"
-                />
-              </a>
-              <!-- <div class="producthunt__wrap">
-                <a
-                  href="https://www.producthunt.com/products/scroogefrog-ai-antifraud?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-scroogefrog-ai-antifraud-2"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  ><img
-                    alt="ScroogeFrog AI Antifraud  - AI ad fraud detection that protects your marketing budget  | Product Hunt"
-                    width="250"
-                    height="54"
-                    class="producthunt__logo"
-                    src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1285122&amp;theme=dark&amp;t=1792399565284"
-                /></a>
-              </div> -->
-              <button
-                class="bottom-header__icon icon-menu"
-                data-spoller="992,max"
-                type="button"
-                aria-label="Open menu"
-              >
-                <span></span>
-              </button>
-              <div class="bottom-header__menu menu">
-                <nav class="menu__body">
-                  <ul class="menu__list">
-                    <!-- <li class="menu__item producthunt__menu">
-                      <a
-                        href="https://www.producthunt.com/products/scroogefrog-ai-antifraud?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-scroogefrog-ai-antifraud-2"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        ><img
-                          alt="ScroogeFrog AI Antifraud  - AI ad fraud detection that protects your marketing budget  | Product Hunt"
-                          width="250"
-                          height="54"
-                          class="producthunt__logo"
-                          src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1285122&amp;theme=dark&amp;t=1792399565284"
-                      /></a>
-                    </li> -->
-                    <li class="menu__item">
-                      <a class="menu__link menu__link_current" href="#plans"
-                        >Subscription plans</a
-                      >
-                    </li>
-                    <li class="menu__item">
-                      <a class="menu__link" href="google-ads-refund.html">Google Ads Refund</a>
-                    </li>
-                    <li class="menu__item">
-                      <a class="menu__link" href="proc.html"
-                        >Dataset processor</a
-                      >
-                    </li>
-                    <li class="menu__item">
-                      <a class="menu__link" href="faq.html">FAQ</a>
-                    </li>
-                    <!-- <li class="menu__item">
-                      <a class="menu__link" href="#offer">Contact us</a>
-                    </li> -->
-                  </ul>
-
-                  <a
-                    class="btn-green menu__login btn_login_link"
-                    href="https://dashboard.scroogefrog.ai/signup"
-                    target="_blank"
-                  >
-                    <span class="menu__login_sign-up">Sign Up / Sign In</span>
-                  </a>
-                </nav>
-              </div>
-            </div>
-          </div>
-        </div>
-      </header>
+      @@include('html/header.html')
       <main class="page">
         <section class="hero">
           <div class="hero__slider swiper">
@@ -104,24 +15,17 @@
                     <div class="slide-hero__left">
                       <div class="slide-hero__decor slide-hero__decor_1"></div>
                       <h1 class="slide-hero__title">
-                        ScroogeFrog AI — a platform that helps you
-                        <span>save your advertising budget</span>
+                        {{t:index.hero.slide1.title}}
                       </h1>
                       <div class="slide-hero__descr">
-                        Traffic Audit, Google Ads Audit, and AI-powered
-                        recommendations —
-                        <span
-                          >all in one place, easy to understand, and showing you
-                          the real quality of the traffic you’re paying
-                          for</span
-                        >
+                        {{t:index.hero.slide1.descr}}
                       </div>
                       <div class="slide-hero__btnrapper">
                         <a
                           class="slide-hero__btn btn btn_login_link"
                           href="https://dashboard.scroogefrog.ai/signup"
                           target="_blank"
-                          >Start a free trial</a
+                          >{{t:common.startTrial}}</a
                         >
                       </div>
                     </div>
@@ -140,8 +44,7 @@
                     <div class="slide-hero__decor slide-hero__decor_3"></div>
                     <div class="slide-hero__decor slide-hero__decor_4"></div>
                     <h1 class="slide-hero__title">
-                      Losing money? We’ll quickly show you where it’s going —
-                      <span>and how to stop it</span>
+                      {{t:index.hero.slide2.title}}
                     </h1>
                     <div class="slide-hero__image slide-hero__image_2">
                       <img
@@ -156,7 +59,7 @@
                         class="slide-hero__btn btn btn_login_link"
                         href="https://dashboard.scroogefrog.ai/signup"
                         target="_blank"
-                        >Start a free trial</a
+                        >{{t:common.startTrial}}</a
                       >
                     </div>
                     <ul class="hero-cols">
@@ -169,8 +72,7 @@
                           />
                         </div>
                         <div class="hero-cols__descr">
-                          Your budget is disappearing, <br />
-                          but <span>you’re not getting any leads</span>
+                          {{t:index.hero.slide2.problem1}}
                         </div>
                       </li>
                       <li class="hero-cols__item">
@@ -182,8 +84,7 @@
                           />
                         </div>
                         <div class="hero-cols__descr">
-                          The reports are complicated —
-                          <span>and no one actually reads them</span>
+                          {{t:index.hero.slide2.problem2}}
                         </div>
                       </li>
                       <li class="hero-cols__item">
@@ -195,8 +96,7 @@
                           />
                         </div>
                         <div class="hero-cols__descr">
-                          Bots and fake clicks are <br />
-                          <span>eating up your monthly budget</span>
+                          {{t:index.hero.slide2.problem3}}
                         </div>
                       </li>
                       <li class="hero-cols__item">
@@ -208,8 +108,7 @@
                           />
                         </div>
                         <div class="hero-cols__descr">
-                          And you’re not even sure <br />
-                          <span>your agency is being honest</span>
+                          {{t:index.hero.slide2.problem4}}
                         </div>
                       </li>
                     </ul>
@@ -219,16 +118,14 @@
               <div class="swiper-slide slide-hero slide-hero_3">
                 <div class="slide-hero__container">
                   <div class="slide-hero__body slide-hero__body_3">
-                    <h1 class="slide-hero__title">
-                       The solution: transparency and automation —
-                      <span>fully customized for you</span>
+                    <h1 class="slide-hero__title">{{t:index.hero.slide3.title}}
                     </h1>
                     <div class="slide-hero__btnrapper">
                       <a
                         class="slide-hero__btn btn btn_login_link"
                         href="https://dashboard.scroogefrog.ai/signup"
                         target="_blank"
-                        >Start a free trial</a
+                        >{{t:common.startTrial}}</a
                       >
                     </div>
                     <div class="hero-solutions">
@@ -244,8 +141,7 @@
                               />
                             </div>
                             <div class="hero-solution__descr">
-                              Automatic Traffic Audit — <br />
-                              <span>we detect bots and fraud</span>
+                              {{t:plans.hero.solution1}}
                             </div>
                           </div>
                           <div class="swiper-slide hero-solution">
@@ -258,11 +154,7 @@
                               />
                             </div>
                             <div class="hero-solution__descr">
-                              Google Ads Audit — <br />
-                              <span
-                                >see which campaigns are eating up your
-                                budget</span
-                              >
+                              {{t:index.hero.slide3.solution2}}
                             </div>
                           </div>
                           <div class="swiper-slide hero-solution">
@@ -275,11 +167,7 @@
                               />
                             </div>
                             <div class="hero-solution__descr">
-                              Custom solution just for your traffic —
-                              <span
-                                >clear action steps on what to turn off or
-                                optimize</span
-                              >
+                              {{t:index.hero.slide3.solution3}}
                             </div>
                           </div>
                         </div>
@@ -294,11 +182,11 @@
         </section>
         <section class="plans" id="plans">
           <div class="plans__container">
-            <h2 class="plans__title title">Subscription Plans</h2>
+            <h2 class="plans__title title">{{t:plans.list.title}}</h2>
             <ul class="plans__cols">
               <li class="plan">
                 <div class="plan__head">
-                  <div class="plan__label">Test</div>
+                  <div class="plan__label">{{t:plans.test.label}}</div>
                   <div class="plan__trial">
                     <img
                       src="@img/plans/gift.svg"
@@ -307,25 +195,23 @@
                       width="14"
                       height="14"
                     />
-                    <span>14 days trial</span>
+                    <span>{{t:plans.common.trial}}</span>
                   </div>
                 </div>
-                <div class="plan__text">Beginner plan for fraud checking</div>
-                <div class="plan__cap">Plan includes:</div>
+                <div class="plan__text">{{t:plans.test.text}}</div>
+                <div class="plan__cap">{{t:plans.common.includes}}</div>
                 <ul class="plan__list">
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/2.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">1 site</div>
+                    <div class="plan__descr">{{t:plans.test.sites}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/6.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">
-                      20,000 clicks for Traffic Audit
-                    </div>
+                    <div class="plan__descr">{{t:plans.test.trafficClicks}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
@@ -337,40 +223,40 @@
                         alt=""
                       />
                     </div>
-                    <div class="plan__descr">1 custom model per month</div>
+                    <div class="plan__descr">{{t:plans.test.models}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/8.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">Ticket system</div>
+                    <div class="plan__descr">{{t:plans.common.ticket}}</div>
                   </li>
                   <li class="plan__item plan__item_off">
                     <div class="plan__icon">
                       <img src="@img/plans/3.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">0 Google accounts</div>
+                    <div class="plan__descr">{{t:plans.test.google}}</div>
                   </li>
                   <li class="plan__item plan__item_off">
                     <div class="plan__icon">
                       <img src="@img/plans/5.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">0 clicks for Google Ads Audit</div>
+                    <div class="plan__descr">{{t:plans.test.adsClicks}}</div>
                   </li>
                 </ul>
                 <div class="plan__bottom">
                   <button class="plan__price-month">
-                    <span>$10</span> /month
+                    <span>$10</span> {{t:plans.common.perMonth}}
                   </button>
                   <button class="plan__price-year">
-                    <span>$60</span> /year
+                    <span>$60</span> {{t:plans.common.perYear}}
                     <span class="plan__disc">-50%</span>
                   </button>
                 </div>
               </li>
               <li class="plan">
                 <div class="plan__head">
-                  <div class="plan__label">Lite</div>
+                  <div class="plan__label">{{t:plans.lite.label}}</div>
                   <div class="plan__trial">
                     <img
                       src="@img/plans/gift.svg"
@@ -379,11 +265,11 @@
                       width="14"
                       height="14"
                     />
-                    <span>14 days trial</span>
+                    <span>{{t:plans.common.trial}}</span>
                   </div>
                 </div>
-                <div class="plan__text">Lite product with minimum features</div>
-                <div class="plan__cap">Plan includes:</div>
+                <div class="plan__text">{{t:plans.lite.text}}</div>
+                <div class="plan__cap">{{t:plans.common.includes}}</div>
                 <ul class="plan__list">
                   <!-- <li class="plan__item">
                     <div class="plan__icon">
@@ -395,35 +281,31 @@
                     <div class="plan__icon">
                       <img src="@img/plans/2.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">3 sites</div>
+                    <div class="plan__descr">{{t:plans.lite.sites}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/3.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">1 Google account</div>
+                    <div class="plan__descr">{{t:plans.lite.google}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/4.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">Refund letters for Google Ads</div>
+                    <div class="plan__descr">{{t:plans.common.refundLetters}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/5.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">
-                      30,000 clicks for Google Ads Audit
-                    </div>
+                    <div class="plan__descr">{{t:plans.lite.adsClicks}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/6.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">
-                      200,000 clicks for Traffic Audit
-                    </div>
+                    <div class="plan__descr">{{t:plans.lite.trafficClicks}}</div>
                   </li>
                   <!-- <li class="plan__item">
                     <div class="plan__icon">
@@ -443,13 +325,13 @@
                         alt=""
                       />
                     </div>
-                    <div class="plan__descr">10 custom models per month</div>
+                    <div class="plan__descr">{{t:plans.lite.models}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/8.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">Ticket system</div>
+                    <div class="plan__descr">{{t:plans.common.ticket}}</div>
                   </li>
                   <!-- <li class="plan__item plan__item_pc">
                     <div class="plan__icon">
@@ -478,17 +360,17 @@
                 </ul>
                 <div class="plan__bottom">
                   <button class="plan__price-month">
-                    <span>$99</span> /month
+                    <span>$99</span> {{t:plans.common.perMonth}}
                   </button>
                   <button class="plan__price-year">
-                    <span>$599</span> /year
+                    <span>$599</span> {{t:plans.common.perYear}}
                     <span class="plan__disc">-50%</span>
                   </button>
                 </div>
               </li>
               <li class="plan">
                 <div class="plan__head">
-                  <div class="plan__label">Medium</div>
+                  <div class="plan__label">{{t:plans.medium.label}}</div>
                   <div class="plan__trial">
                     <img
                       src="@img/plans/gift.svg"
@@ -497,13 +379,11 @@
                       width="14"
                       height="14"
                     />
-                    <span>14 days trial</span>
+                    <span>{{t:plans.common.trial}}</span>
                   </div>
                 </div>
-                <div class="plan__text">
-                  Balanced plan with standard features for growing teams
-                </div>
-                <div class="plan__cap">Plan includes:</div>
+                <div class="plan__text">{{t:plans.medium.text}}</div>
+                <div class="plan__cap">{{t:plans.common.includes}}</div>
                 <ul class="plan__list">
                   <!-- <li class="plan__item">
                     <div class="plan__icon">
@@ -515,35 +395,31 @@
                     <div class="plan__icon">
                       <img src="@img/plans/2.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">10 sites</div>
+                    <div class="plan__descr">{{t:plans.medium.sites}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/3.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">5 Google accounts</div>
+                    <div class="plan__descr">{{t:plans.medium.google}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/4.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">Refund letters for Google Ads</div>
+                    <div class="plan__descr">{{t:plans.common.refundLetters}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/5.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">
-                      300,000 clicks for Google Ads Audit
-                    </div>
+                    <div class="plan__descr">{{t:plans.medium.adsClicks}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/6.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">
-                      2,000,000 clicks for Traffic Audit
-                    </div>
+                    <div class="plan__descr">{{t:plans.medium.trafficClicks}}</div>
                   </li>
                   <!-- <li class="plan__item">
                     <div class="plan__icon">
@@ -561,19 +437,19 @@
                         alt=""
                       />
                     </div>
-                    <div class="plan__descr">100 custom models per month</div>
+                    <div class="plan__descr">{{t:plans.medium.models}}</div>
                   </li>
                   <li class="plan__item plan__hidden">
                     <div class="plan__icon">
                       <img src="@img/plans/8.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">Ticket system</div>
+                    <div class="plan__descr">{{t:plans.common.ticket}}</div>
                   </li>
                   <li class="plan__item plan__hidden">
                     <div class="plan__icon">
                       <img src="@img/plans/9.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">Ability to connect MCC</div>
+                    <div class="plan__descr">{{t:plans.common.mcc}}</div>
                   </li>
                   <!-- <li class="plan__item plan__item_pc">
                     <div class="plan__icon">
@@ -594,20 +470,20 @@
                     <div class="plan__descr">-</div>
                   </li> -->
                 </ul>
-                <button class="plan__toggle">More about the plan</button>
+                <button class="plan__toggle" data-text-more="{{t:plans.common.more}}" data-text-less="{{t:plans.common.less}}">{{t:plans.common.more}}</button>
                 <div class="plan__bottom">
                   <button class="plan__price-month">
-                    <span>$249</span> /month
+                    <span>$249</span> {{t:plans.common.perMonth}}
                   </button>
                   <button class="plan__price-year">
-                    <span>$1499</span> /year
+                    <span>$1499</span> {{t:plans.common.perYear}}
                     <span class="plan__disc">-50%</span>
                   </button>
                 </div>
               </li>
               <li class="plan">
                 <div class="plan__head">
-                  <div class="plan__label">Pro</div>
+                  <div class="plan__label">{{t:plans.pro.label}}</div>
                   <div class="plan__trial">
                     <img
                       src="@img/plans/gift.svg"
@@ -616,11 +492,11 @@
                       width="14"
                       height="14"
                     />
-                    <span>14 days trial</span>
+                    <span>{{t:plans.common.trial}}</span>
                   </div>
                 </div>
-                <div class="plan__text">Pro plan with advanced features</div>
-                <div class="plan__cap">Plan includes:</div>
+                <div class="plan__text">{{t:plans.pro.text}}</div>
+                <div class="plan__cap">{{t:plans.common.includes}}</div>
                 <ul class="plan__list">
                   <!-- <li class="plan__item">
                     <div class="plan__icon">
@@ -632,35 +508,31 @@
                     <div class="plan__icon">
                       <img src="@img/plans/2.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">100 sites</div>
+                    <div class="plan__descr">{{t:plans.pro.sites}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/3.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">100 Google accounts</div>
+                    <div class="plan__descr">{{t:plans.pro.google}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/4.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">Refund letters for Google Ads</div>
+                    <div class="plan__descr">{{t:plans.common.refundLetters}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/5.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">
-                      3,000,000 clicks for Google Ads Audit
-                    </div>
+                    <div class="plan__descr">{{t:plans.pro.adsClicks}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/6.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">
-                      20,000,000 clicks for Traffic Audit
-                    </div>
+                    <div class="plan__descr">{{t:plans.pro.trafficClicks}}</div>
                   </li>
                   <!-- <li class="plan__item">
                     <div class="plan__icon">
@@ -681,25 +553,25 @@
                         alt=""
                       />
                     </div>
-                    <div class="plan__descr">1000 custom models per month</div>
+                    <div class="plan__descr">{{t:plans.pro.models}}</div>
                   </li>
                   <li class="plan__item plan__hidden">
                     <div class="plan__icon">
                       <img src="@img/plans/8.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">Ticket system</div>
+                    <div class="plan__descr">{{t:plans.common.ticket}}</div>
                   </li>
                   <li class="plan__item plan__hidden">
                     <div class="plan__icon">
                       <img src="@img/plans/9.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">Ability to connect MCC</div>
+                    <div class="plan__descr">{{t:plans.common.mcc}}</div>
                   </li>
                   <li class="plan__item plan__hidden">
                     <div class="plan__icon">
                       <img src="@img/plans/10.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">Individual plan available</div>
+                    <div class="plan__descr">{{t:plans.pro.individual}}</div>
                   </li>
                   <!-- <li class="plan__item plan__hidden">
                     <div class="plan__icon">
@@ -711,23 +583,23 @@
                     <div class="plan__icon">
                       <img src="@img/plans/12.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">Dedicated account manager</div>
+                    <div class="plan__descr">{{t:plans.pro.manager}}</div>
                   </li>
                 </ul>
-                <button class="plan__toggle">More about the plan</button>
+                <button class="plan__toggle" data-text-more="{{t:plans.common.more}}" data-text-less="{{t:plans.common.less}}">{{t:plans.common.more}}</button>
                 <div class="plan__bottom">
                   <button class="plan__price-month">
-                    <span>$499</span> /month
+                    <span>$499</span> {{t:plans.common.perMonth}}
                   </button>
                   <button class="plan__price-year">
-                    <span>$2999</span> /year
+                    <span>$2999</span> {{t:plans.common.perYear}}
                     <span class="plan__disc">-50%</span>
                   </button>
                 </div>
               </li>
               <li class="plan">
                 <div class="plan__head">
-                  <div class="plan__label">Custom</div>
+                  <div class="plan__label">{{t:plans.custom.label}}</div>
                   <div class="plan__trial">
                     <img
                       src="@img/plans/gift.svg"
@@ -736,43 +608,35 @@
                       width="14"
                       height="14"
                     />
-                    <span>14 days trial</span>
+                    <span>{{t:plans.common.trial}}</span>
                   </div>
                 </div>
-                <div class="plan__text">Tailored plan for your needs</div>
-                <div class="plan__cap">Plan includes:</div>
+                <div class="plan__text">{{t:plans.custom.text}}</div>
+                <div class="plan__cap">{{t:plans.common.includes}}</div>
                 <ul class="plan__list">
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/3.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">
-                      You can add Unlimited Google Accounts
-                    </div>
+                    <div class="plan__descr">{{t:plans.custom.google}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/1.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">
-                      You can check Unlimited Visitors in Google Ads Audit
-                    </div>
+                    <div class="plan__descr">{{t:plans.custom.adsVisitors}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/6.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">
-                      You can check Unlimited Domains
-                    </div>
+                    <div class="plan__descr">{{t:plans.custom.domains}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
                       <img src="@img/plans/13.svg" loading="lazy" alt="" />
                     </div>
-                    <div class="plan__descr">
-                      You can check Unlimited Visitors in Traffic Audit
-                    </div>
+                    <div class="plan__descr">{{t:plans.custom.trafficVisitors}}</div>
                   </li>
                   <li class="plan__item">
                     <div class="plan__icon">
@@ -784,9 +648,7 @@
                         alt=""
                       />
                     </div>
-                    <div class="plan__descr">
-                      You can create Unlimited custom models each month
-                    </div>
+                    <div class="plan__descr">{{t:plans.custom.models}}</div>
                   </li>
                   <!-- <li class="plan__item">
                     <div class="plan__icon">
@@ -800,26 +662,20 @@
                 <a
                   class="plan__btn btn-green"
                   href="https://linktr.ee/ai_antifraud_scroogefrog"
-                  >Contact a manager</a
+                  >{{t:plans.custom.btn}}</a
                 >
               </li>
             </ul>
             <div class="plans__descr">
               <p>
-                *Secure Payments & Trial Policy <br />
-                All financial transactions are fully encrypted, and your data is
-                protected through the international payment system Stripe. Your
-                subscription fee will only be charged after your free trial
-                period ends — giving you time to test our system first. If you
-                cancel your subscription during the trial, no payment will be
-                processed.
+                {{t:plans.list.note}}
               </p>
             </div>
           </div>
         </section>
         <section class="benefits" id="benefits">
           <div class="benefits__container">
-            <h2 class="benefits__title title">Our Benefits</h2>
+            <h2 class="benefits__title title">{{t:plans.benefits.title}}</h2>
             <ul class="benefits__cols">
               <li class="benefit">
                 <div class="benefit__top">
@@ -832,13 +688,10 @@
                       height="30"
                     />
                   </div>
-                  <div class="benefit__cap">Any Traffic Supported</div>
+                  <div class="benefit__cap">{{t:plans.benefits.item1.title}}</div>
                 </div>
                 <div class="benefit__descr">
-                  <p>
-                    It can check impressions and clicks for fraud patterns as
-                    well as leads
-                  </p>
+                  <p>{{t:plans.benefits.item1.descr}}</p>
                 </div>
               </li>
               <li class="benefit">
@@ -852,13 +705,10 @@
                       height="30"
                     />
                   </div>
-                  <div class="benefit__cap">Automated Refund Requests</div>
+                  <div class="benefit__cap">{{t:plans.benefits.item2.title}}</div>
                 </div>
                 <div class="benefit__descr">
-                  <p>
-                    Support in writing refund letters to ad networks, increasing
-                    your profitability
-                  </p>
+                  <p>{{t:plans.benefits.item2.descr}}</p>
                 </div>
               </li>
               <li class="benefit">
@@ -872,12 +722,10 @@
                       height="30"
                     />
                   </div>
-                  <div class="benefit__cap">Real-Time Fraud Detection</div>
+                  <div class="benefit__cap">{{t:plans.benefits.item3.title}}</div>
                 </div>
                 <div class="benefit__descr">
-                  <p>
-                    Detect and block fraud in real-time for immediate protection
-                  </p>
+                  <p>{{t:plans.benefits.item3.descr}}</p>
                 </div>
               </li>
               <li class="benefit">
@@ -891,13 +739,10 @@
                       height="30"
                     />
                   </div>
-                  <div class="benefit__cap">Seamless Integration</div>
+                  <div class="benefit__cap">{{t:plans.benefits.item4.title}}</div>
                 </div>
                 <div class="benefit__descr">
-                  <p>
-                    Our solution is easily integrated with your existing
-                    advertising systems
-                  </p>
+                  <p>{{t:plans.benefits.item4.descr}}</p>
                 </div>
               </li>
               <li class="benefit">
@@ -911,13 +756,10 @@
                       height="30"
                     />
                   </div>
-                  <div class="benefit__cap">Enterprise-Level Data Security</div>
+                  <div class="benefit__cap">{{t:plans.benefits.item5.title}}</div>
                 </div>
                 <div class="benefit__descr">
-                  <p>
-                    We ensure top-notch security, following GDPR standards to
-                    protect your data
-                  </p>
+                  <p>{{t:plans.benefits.item5.descr}}</p>
                 </div>
               </li>
               <li class="benefit">
@@ -931,10 +773,10 @@
                       height="30"
                     />
                   </div>
-                  <div class="benefit__cap">Free Trial for New Clients</div>
+                  <div class="benefit__cap">{{t:plans.benefits.item6.title}}</div>
                 </div>
                 <div class="benefit__descr">
-                  <p>Try our solution without any initial commitment</p>
+                  <p>{{t:plans.benefits.item6.descr}}</p>
                 </div>
               </li>
             </ul>
@@ -942,12 +784,12 @@
         </section>
         <section class="models plans__models">
           <div class="models__container">
-            <h2 class="models__title title">What ML models do we use?</h2>
+            <h2 class="models__title title">{{t:index.models.title}}</h2>
             <div class="models__labels">
               <div class="models__label">
-                <span>Long Short-Term Memory Network (LSTM)</span>
+                <span>{{t:index.models.lstm}}</span>
               </div>
-              <div class="models__label"><span>Gradient boosting</span></div>
+              <div class="models__label"><span>{{t:index.models.boosting}}</span></div>
             </div>
             <div class="models__image">
               <img
@@ -964,7 +806,7 @@
                 class="btn btn_login_link"
                 target="_blank"
                 href="https://dashboard.scroogefrog.ai/signup"
-                >Start a free trial</a
+                >{{t:common.startTrial}}</a
               >
             </div>
           </div>

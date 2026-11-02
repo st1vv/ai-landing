@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "title": "ScroogeFrog — Tarifs"
+  },
+  "hero": {
+    "solution1": "Audit automatique du trafic — <br /> <span>nous détectons bots et fraude</span>"
+  },
+  "list": {
+    "title": "Nos tarifs",
+    "note": "*Paiements sécurisés et période d’essai <br /> Toutes les transactions financières sont entièrement chiffrées et vos données sont protégées par le système de paiement international Stripe. L’abonnement n’est facturé qu’à la fin de la période d’essai gratuite — vous avez donc le temps de tester notre système. Si vous annulez votre abonnement pendant l’essai, aucun paiement ne sera prélevé."
+  },
+  "common": {
+    "trial": "14 jours d’essai",
+    "includes": "Le forfait comprend :",
+    "perMonth": "/mois",
+    "perYear": "/an",
+    "more": "En savoir plus",
+    "less": "Réduire",
+    "ticket": "Système de tickets",
+    "refundLetters": "Lettres de remboursement Google Ads",
+    "mcc": "Connexion de comptes MCC"
+  },
+  "test": {
+    "label": "Test",
+    "text": "Forfait d’initiation pour vérifier la fraude",
+    "sites": "1 site",
+    "trafficClicks": "20 000 clics pour l’audit du trafic",
+    "models": "1 modèle personnalisé par mois",
+    "google": "0 compte Google",
+    "adsClicks": "0 clic pour l’audit Google Ads"
+  },
+  "lite": {
+    "label": "Lite",
+    "text": "Forfait léger avec les fonctions essentielles",
+    "sites": "3 sites",
+    "google": "1 compte Google",
+    "adsClicks": "30 000 clics pour l’audit Google Ads",
+    "trafficClicks": "200 000 clics pour l’audit du trafic",
+    "models": "10 modèles personnalisés par mois"
+  },
+  "medium": {
+    "label": "Medium",
+    "text": "Forfait équilibré pour les équipes en croissance",
+    "sites": "10 sites",
+    "google": "5 comptes Google",
+    "adsClicks": "300 000 clics pour l’audit Google Ads",
+    "trafficClicks": "2 000 000 clics pour l’audit du trafic",
+    "models": "100 modèles personnalisés par mois"
+  },
+  "pro": {
+    "label": "Pro",
+    "text": "Forfait Pro avec fonctions avancées",
+    "sites": "100 sites",
+    "google": "100 comptes Google",
+    "adsClicks": "3 000 000 clics pour l’audit Google Ads",
+    "trafficClicks": "20 000 000 clics pour l’audit du trafic",
+    "models": "1000 modèles personnalisés par mois",
+    "individual": "Forfait individuel disponible",
+    "manager": "Responsable de compte dédié"
+  },
+  "custom": {
+    "label": "Custom",
+    "text": "Un forfait adapté à vos besoins",
+    "google": "Comptes Google illimités",
+    "adsVisitors": "Visiteurs illimités dans l’audit Google Ads",
+    "domains": "Domaines illimités à vérifier",
+    "trafficVisitors": "Visiteurs illimités dans l’audit du trafic",
+    "models": "Modèles personnalisés illimités chaque mois",
+    "btn": "Contacter un conseiller"
+  },
+  "benefits": {
+    "title": "Nos avantages",
+    "item1": {
+      "title": "Tout type de trafic",
+      "descr": "Vérifie les impressions, les clics et les leads pour détecter les schémas de fraude"
+    },
+    "item2": {
+      "title": "Demandes de remboursement automatisées",
+      "descr": "Aide à la rédaction des lettres de remboursement aux régies publicitaires pour augmenter votre rentabilité"
+    },
+    "item3": {
+      "title": "Détection de fraude en temps réel",
+      "descr": "Détectez et bloquez la fraude en temps réel pour une protection immédiate"
+    },
+    "item4": {
+      "title": "Intégration transparente",
+      "descr": "Notre solution s’intègre facilement à vos outils publicitaires existants"
+    },
+    "item5": {
+      "title": "Sécurité des données de niveau entreprise",
+      "descr": "Nous garantissons une sécurité maximale, conforme au RGPD, pour protéger vos données"
+    },
+    "item6": {
+      "title": "Essai gratuit pour les nouveaux clients",
+      "descr": "Testez notre solution sans aucun engagement"
+    }
+  }
+}

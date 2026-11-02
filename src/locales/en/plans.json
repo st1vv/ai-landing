@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "title": "ScroogeFrog Subscription plans"
+  },
+  "hero": {
+    "solution1": "Automatic Traffic Audit — <br /> <span>we detect bots and fraud</span>"
+  },
+  "list": {
+    "title": "Subscription Plans",
+    "note": "*Secure Payments & Trial Policy <br /> All financial transactions are fully encrypted, and your data is protected through the international payment system Stripe. Your subscription fee will only be charged after your free trial period ends — giving you time to test our system first. If you cancel your subscription during the trial, no payment will be processed."
+  },
+  "common": {
+    "trial": "14 days trial",
+    "includes": "Plan includes:",
+    "perMonth": "/month",
+    "perYear": "/year",
+    "more": "More about the plan",
+    "less": "Less about the plan",
+    "ticket": "Ticket system",
+    "refundLetters": "Refund letters for Google Ads",
+    "mcc": "Ability to connect MCC"
+  },
+  "test": {
+    "label": "Test",
+    "text": "Beginner plan for fraud checking",
+    "sites": "1 site",
+    "trafficClicks": "20,000 clicks for Traffic Audit",
+    "models": "1 custom model per month",
+    "google": "0 Google accounts",
+    "adsClicks": "0 clicks for Google Ads Audit"
+  },
+  "lite": {
+    "label": "Lite",
+    "text": "Lite product with minimum features",
+    "sites": "3 sites",
+    "google": "1 Google account",
+    "adsClicks": "30,000 clicks for Google Ads Audit",
+    "trafficClicks": "200,000 clicks for Traffic Audit",
+    "models": "10 custom models per month"
+  },
+  "medium": {
+    "label": "Medium",
+    "text": "Balanced plan with standard features for growing teams",
+    "sites": "10 sites",
+    "google": "5 Google accounts",
+    "adsClicks": "300,000 clicks for Google Ads Audit",
+    "trafficClicks": "2,000,000 clicks for Traffic Audit",
+    "models": "100 custom models per month"
+  },
+  "pro": {
+    "label": "Pro",
+    "text": "Pro plan with advanced features",
+    "sites": "100 sites",
+    "google": "100 Google accounts",
+    "adsClicks": "3,000,000 clicks for Google Ads Audit",
+    "trafficClicks": "20,000,000 clicks for Traffic Audit",
+    "models": "1000 custom models per month",
+    "individual": "Individual plan available",
+    "manager": "Dedicated account manager"
+  },
+  "custom": {
+    "label": "Custom",
+    "text": "Tailored plan for your needs",
+    "google": "You can add Unlimited Google Accounts",
+    "adsVisitors": "You can check Unlimited Visitors in Google Ads Audit",
+    "domains": "You can check Unlimited Domains",
+    "trafficVisitors": "You can check Unlimited Visitors in Traffic Audit",
+    "models": "You can create Unlimited custom models each month",
+    "btn": "Contact a manager"
+  },
+  "benefits": {
+    "title": "Our Benefits",
+    "item1": {
+      "title": "Any Traffic Supported",
+      "descr": "It can check impressions and clicks for fraud patterns as well as leads"
+    },
+    "item2": {
+      "title": "Automated Refund Requests",
+      "descr": "Support in writing refund letters to ad networks, increasing your profitability"
+    },
+    "item3": {
+      "title": "Real-Time Fraud Detection",
+      "descr": "Detect and block fraud in real-time for immediate protection"
+    },
+    "item4": {
+      "title": "Seamless Integration",
+      "descr": "Our solution is easily integrated with your existing advertising systems"
+    },
+    "item5": {
+      "title": "Enterprise-Level Data Security",
+      "descr": "We ensure top-notch security, following GDPR standards to protect your data"
+    },
+    "item6": {
+      "title": "Free Trial for New Clients",
+      "descr": "Try our solution without any initial commitment"
+    }
+  }
+}

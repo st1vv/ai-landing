@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "title": "ScroogeFrog Dataset Processor"
+  },
+  "hero": {
+    "title": "Custom Dataset Processor – <br /> AI-Powered Ad Fraud Protection Tailored to Your Data",
+    "cap": "We work for results. First the result – <br /> then the payment",
+    "descr": "Upload your dataset (1M+ rows) <span>and let us do the rest</span>. Our experts train a dedicated AI model based on your specific data to uncover patterns of fake visitors in the situation",
+    "col1": "Works with raw ad data: impressions, clicks, conversions",
+    "col2": "Tailored AI model built just for you",
+    "col3": "Built for agencies, networks, and performance marketers",
+    "col4": "No upfront cost: payment only after results"
+  },
+  "why": {
+    "title": "Why Choose Our Dataset Processor?",
+    "label": "We don’t guess – we work with your actual traffic data to deliver real business value",
+    "item1": {
+      "cap": "Individual AI Model",
+      "descr": "Custom-built and trained on your data — not general"
+    },
+    "item2": {
+      "cap": "Free Pilot Stage",
+      "descr": "Validate the value at no cost before moving forward"
+    },
+    "item3": {
+      "cap": "Guaranteed Confidentiality",
+      "descr": "NDA-first approach to ensure your data stays protected"
+    },
+    "item4": {
+      "cap": "Transparent & Risk-Free",
+      "descr": "No results? No payment. No small print"
+    },
+    "item5": {
+      "cap": "Expert Guidance & Support",
+      "descr": "Any marketing and tech consultations"
+    }
+  },
+  "work": {
+    "title": "How We Work: Simple, Transparent, Efficient",
+    "step1": {
+      "cap": "Initial consultation",
+      "descr": "We start with full confidentiality"
+    },
+    "step2": {
+      "cap": "Dataset Submission",
+      "descr": "You provide structured data that should be analysed (impressions, clicks or conversions with as many parameters as you can collect)"
+    },
+    "step3": {
+      "cap": "Feasibility Validation",
+      "descr": "We review and confirm if we can take it into work"
+    },
+    "step4": {
+      "cap": "Column Marking & Matching",
+      "descr": "We align your data to our models standards"
+    },
+    "step5": {
+      "cap": "Model Training",
+      "descr": "Our team builds and trains your custom AI model"
+    },
+    "step6": {
+      "cap": "Result Delivery",
+      "descr": "We provide you a report about all the data you sent grouped by values from columns with fraud percentage for each value"
+    },
+    "step7": {
+      "cap": "Client Approval",
+      "descr": "You review and approve the outcome"
+    },
+    "step8": {
+      "cap": "Pricing & Volume Agreement",
+      "descr": "Only after you're happy with the pilot"
+    },
+    "step9": {
+      "cap": "Integration",
+      "descr": "We set up final delivery and support structures"
+    },
+    "step10": {
+      "cap": "Long-Term Work Begins",
+      "descr": "Scalable, repeatable, performance-driven"
+    },
+    "stepLabel": "Step"
+  }
+}

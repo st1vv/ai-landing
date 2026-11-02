@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "ScroogeFrog AI Antifraud"
+  },
+  "hero": {
+    "slide1": {
+      "title": "ScroogeFrog AI — la plateforme qui vous aide à <span>protéger votre budget publicitaire</span>",
+      "descr": "Audit du trafic, audit Google Ads et recommandations par IA — <span>tout en un seul endroit, clair et lisible, pour voir la qualité réelle du trafic que vous payez</span>"
+    },
+    "slide2": {
+      "title": "Vous perdez de l’argent ? Nous vous montrons vite où il part — <span>et comment l’arrêter</span>",
+      "problem1": "Votre budget s’envole, <br /> mais <span>aucun lead n’arrive</span>",
+      "problem2": "Les rapports sont complexes — <span>et personne ne les lit</span>",
+      "problem3": "Bots et faux clics <br /> <span>dévorent votre budget mensuel</span>",
+      "problem4": "Et vous n’êtes même pas sûr <br /> <span>que votre agence soit honnête</span>"
+    },
+    "slide3": {
+      "title": "La solution : transparence et automatisation — <span>entièrement adaptées à vous</span>",
+      "solution1": "Audit automatique du trafic — <br /> <span>nous détectons bots et fraude</span>",
+      "solution2": "Audit Google Ads — <br /> <span>voyez quelles campagnes dévorent votre budget</span>",
+      "solution3": "Une solution sur mesure pour votre trafic — <span>des actions claires : quoi couper, quoi optimiser</span>"
+    }
+  },
+  "interface": {
+    "title": "Une interface <span>que tout le monde comprend</span>",
+    "descr": "Un tableau de bord simple et intuitif :<span> ajoutez les codes de suivi et obtenez un rapport clair et commenté. Vous gardez le contrôle de votre budget</span>",
+    "item1": "8 % du trafic <br /> identifié comme bots",
+    "item2": "Recommandation IA : mettez en pause keyword_4 et keyword_7",
+    "item3": "campaign_5 — <br /> activité anormale détectée"
+  },
+  "solutions": {
+    "stepLabel": "Étape",
+    "title": "Données complexes, solutions simples",
+    "descr": "<span>ScroogeFrog transforme vos rapports publicitaires en étapes claires :</span> où est le problème, que corriger et comment cela protège votre budget",
+    "step1": {
+      "title": "Créez",
+      "descr": "Inscrivez-vous, configurez votre compte et ajoutez vos données"
+    },
+    "step2": {
+      "title": "Installez",
+      "descr": "Placez les codes de suivi antifraude sur votre site"
+    },
+    "step3": {
+      "title": "Optimisez",
+      "descr": "L’IA détecte la fraude, montre quoi corriger et vous aide à optimiser vos campagnes"
+    }
+  },
+  "libs": {
+    "title": "Bibliothèques utilisées pour entraîner nos modèles :"
+  },
+  "models": {
+    "title": "Quels modèles de ML utilisons-nous ?",
+    "lstm": "Réseau à mémoire court et long terme (LSTM)",
+    "boosting": "Gradient boosting"
+  }
+}

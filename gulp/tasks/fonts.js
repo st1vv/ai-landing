@@ -44,6 +44,15 @@ export const ttfToWoff = () => {
 		// Выгружаем в папку с результатом
 		.pipe(app.gulp.dest(`${app.path.build.fonts}`));
 }
+// Шрифты для языков без глифов в Poppins (uk — Montserrat, ja — Noto Sans JP)
+// Берутся из пакетов @fontsource-variable, @font-face подключаются в scss/fonts/lang-fonts.scss и scss/fonts-ja.scss
+export const fontsLang = () => {
+	return app.gulp.src([
+		`node_modules/@fontsource-variable/montserrat/files/*-wght-normal.woff2`,
+		`node_modules/@fontsource-variable/noto-sans-jp/files/*-wght-normal.woff2`,
+	])
+		.pipe(app.gulp.dest(`${app.path.build.fonts}`));
+}
 export const fontsStyle = () => {
 	// Файл стилей подключения шрифтов
 	let fontsFile = `${app.path.srcFolder}/scss/fonts/fonts.scss`;

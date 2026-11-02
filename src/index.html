@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="en">
-  @@include('html/head.html', { "title":"ScroogeFrog AI Antifraud" })
+<html lang="{{lang}}">
+  @@include('html/head.html', { "title":"{{t:index.meta.title}}" })
 
   <body>
     <div class="wrapper">
@@ -15,24 +15,17 @@
                     <div class="slide-hero__left">
                       <div class="slide-hero__decor slide-hero__decor_1"></div>
                       <h1 class="slide-hero__title">
-                        ScroogeFrog AI — a platform that helps you
-                        <span>save your advertising budget</span>
+                        {{t:index.hero.slide1.title}}
                       </h1>
                       <div class="slide-hero__descr">
-                        Traffic Audit, Google Ads Audit, and AI-powered
-                        recommendations —
-                        <span
-                          >all in one place, easy to understand, and showing you
-                          the real quality of the traffic you’re paying
-                          for</span
-                        >
+                        {{t:index.hero.slide1.descr}}
                       </div>
                       <div class="slide-hero__btnrapper">
                         <a
                           class="slide-hero__btn btn btn_login_link"
                           href="https://dashboard.scroogefrog.ai/signup"
                           target="_blank"
-                          >Start a free trial</a
+                          >{{t:common.startTrial}}</a
                         >
                       </div>
                     </div>
@@ -51,8 +44,7 @@
                     <div class="slide-hero__decor slide-hero__decor_3"></div>
                     <div class="slide-hero__decor slide-hero__decor_4"></div>
                     <h1 class="slide-hero__title">
-                      Losing money? We’ll quickly show you where it’s going —
-                      <span>and how to stop it</span>
+                      {{t:index.hero.slide2.title}}
                     </h1>
                     <div class="slide-hero__image slide-hero__image_2">
                       <img
@@ -67,7 +59,7 @@
                         class="slide-hero__btn btn btn_login_link"
                         href="https://dashboard.scroogefrog.ai/signup"
                         target="_blank"
-                        >Start a free trial</a
+                        >{{t:common.startTrial}}</a
                       >
                     </div>
                     <ul class="hero-cols">
@@ -80,8 +72,7 @@
                           />
                         </div>
                         <div class="hero-cols__descr">
-                          Your budget is disappearing, <br />
-                          but <span>you’re not getting any leads</span>
+                          {{t:index.hero.slide2.problem1}}
                         </div>
                       </li>
                       <li class="hero-cols__item">
@@ -93,8 +84,7 @@
                           />
                         </div>
                         <div class="hero-cols__descr">
-                          The reports are complicated —
-                          <span>and no one actually reads them</span>
+                          {{t:index.hero.slide2.problem2}}
                         </div>
                       </li>
                       <li class="hero-cols__item">
@@ -106,8 +96,7 @@
                           />
                         </div>
                         <div class="hero-cols__descr">
-                          Bots and fake clicks are <br />
-                          <span>eating up your monthly budget</span>
+                          {{t:index.hero.slide2.problem3}}
                         </div>
                       </li>
                       <li class="hero-cols__item">
@@ -119,8 +108,7 @@
                           />
                         </div>
                         <div class="hero-cols__descr">
-                          And you’re not even sure <br />
-                          <span>your agency is being honest</span>
+                          {{t:index.hero.slide2.problem4}}
                         </div>
                       </li>
                     </ul>
@@ -131,15 +119,14 @@
                 <div class="slide-hero__container">
                   <div class="slide-hero__body slide-hero__body_3">
                     <h1 class="slide-hero__title">
-                       The solution: transparency and automation —
-                      <span>fully customized for you</span>
+                      {{t:index.hero.slide3.title}}
                     </h1>
                     <div class="slide-hero__btnrapper">
                       <a
                         class="slide-hero__btn btn btn_login_link"
                         href="https://dashboard.scroogefrog.ai/signup"
                         target="_blank"
-                        >Start a free trial</a
+                        >{{t:common.startTrial}}</a
                       >
                     </div>
                     <div class="hero-solutions">
@@ -155,8 +142,7 @@
                               />
                             </div>
                             <div class="hero-solution__descr">
-                              Automatic traffic audit — <br />
-                              <span>we detect bots and fraud</span>
+                              {{t:index.hero.slide3.solution1}}
                             </div>
                           </div>
                           <div class="swiper-slide hero-solution">
@@ -169,11 +155,7 @@
                               />
                             </div>
                             <div class="hero-solution__descr">
-                              Google Ads Audit — <br />
-                              <span
-                                >see which campaigns are eating up your
-                                budget</span
-                              >
+                              {{t:index.hero.slide3.solution2}}
                             </div>
                           </div>
                           <div class="swiper-slide hero-solution">
@@ -186,11 +168,7 @@
                               />
                             </div>
                             <div class="hero-solution__descr">
-                              Custom solution just for your traffic —
-                              <span
-                                >clear action steps on what to turn off or
-                                optimize</span
-                              >
+                              {{t:index.hero.slide3.solution3}}
                             </div>
                           </div>
                         </div>
@@ -206,19 +184,15 @@
         <section class="interface">
           <div class="interface__container">
             <h2 class="interface__title title">
-              The interface <span>anyone can understand</span>
+              {{t:index.interface.title}}
             </h2>
             <div class="interface__descr">
-              A simple, intuitive dashboard:<span>
-                add tracking codes and get a clear, annotated report. You stay
-                in control of your budget</span
-              >
+              {{t:index.interface.descr}}
             </div>
             <ul class="interface__cols">
               <li class="interface-item">
                 <h3 class="interface-item__cap">
-                  8% of traffic <br />
-                  identified as bots
+                  {{t:index.interface.item1}}
                 </h3>
                 <div class="interface-item__image">
                   <img src="@img/interface/1.png" loading="lazy" alt="" />
@@ -226,7 +200,7 @@
               </li>
               <li class="interface-item">
                 <h3 class="interface-item__cap">
-                  AI recommendation: Pause keyword_4 and keyword_7
+                  {{t:index.interface.item2}}
                 </h3>
                 <div class="interface-item__image">
                   <img src="@img/interface/2.png" loading="lazy" alt="" />
@@ -234,8 +208,7 @@
               </li>
               <li class="interface-item">
                 <h3 class="interface-item__cap">
-                  campaign_5 — <br />
-                  abnormal activity detected
+                  {{t:index.interface.item3}}
                 </h3>
                 <div class="interface-item__image">
                   <img src="@img/interface/3.png" loading="lazy" alt="" />
@@ -247,16 +220,13 @@
         <section class="solutions">
           <div class="solutions__container">
             <h2 class="solutions__title title">
-              Complex data, simple solutions
+              {{t:index.solutions.title}}
             </h2>
             <div class="solutions__descr">
-              <span
-                >ScroogeFrog turns advertising reports into clear steps:</span
-              >
-              where the problem is, what to fix, and how it protects your budget
+              {{t:index.solutions.descr}}
             </div>
             <ul class="solutions__cols">
-              <li class="solution">
+              <li class="solution" data-step-label="{{t:index.solutions.stepLabel}}">
                 <div class="solution__wrapper">
                   <div class="solution__icon">
                     <img
@@ -267,13 +237,13 @@
                       alt=""
                     />
                   </div>
-                  <h3 class="solution__cap">Create</h3>
+                  <h3 class="solution__cap">{{t:index.solutions.step1.title}}</h3>
                   <div class="solution__descr">
-                    Sign up, set up your account, and add your data
+                    {{t:index.solutions.step1.descr}}
                   </div>
                 </div>
               </li>
-              <li class="solution">
+              <li class="solution" data-step-label="{{t:index.solutions.stepLabel}}">
                 <div class="solution__wrapper">
                   <div class="solution__icon">
                     <img
@@ -284,13 +254,13 @@
                       alt=""
                     />
                   </div>
-                  <h3 class="solution__cap">Install</h3>
+                  <h3 class="solution__cap">{{t:index.solutions.step2.title}}</h3>
                   <div class="solution__descr">
-                    Place the antifraud tracking codes on your website
+                    {{t:index.solutions.step2.descr}}
                   </div>
                 </div>
               </li>
-              <li class="solution">
+              <li class="solution" data-step-label="{{t:index.solutions.stepLabel}}">
                 <div class="solution__wrapper">
                   <div class="solution__icon">
                     <img
@@ -301,10 +271,9 @@
                       alt=""
                     />
                   </div>
-                  <h3 class="solution__cap">Optimize</h3>
+                  <h3 class="solution__cap">{{t:index.solutions.step3.title}}</h3>
                   <div class="solution__descr">
-                    AI detects fraud, shows what to fix, and helps you optimize
-                    your campaigns
+                    {{t:index.solutions.step3.descr}}
                   </div>
                 </div>
               </li>
@@ -314,7 +283,7 @@
                 class="solutions__btn btn btn_login_link"
                 href="https://dashboard.scroogefrog.ai/signup"
                 target="_blank"
-                >Start a free trial</a
+                >{{t:common.startTrial}}</a
               >
             </div>
           </div>
@@ -322,7 +291,7 @@
         <section class="libs">
           <div class="libs__container">
             <h2 class="libs__title title">
-              Libraries we use to train models:
+              {{t:index.libs.title}}
             </h2>
             <div class="libs__slider swiper">
               <div class="libs__wrapper swiper-wrapper">
@@ -383,12 +352,12 @@
         </section>
         <section class="models">
           <div class="models__container">
-            <h2 class="models__title title">What ML models do we use?</h2>
+            <h2 class="models__title title">{{t:index.models.title}}</h2>
             <div class="models__labels">
               <div class="models__label">
-                <span>Long Short-Term Memory Network (LSTM)</span>
+                <span>{{t:index.models.lstm}}</span>
               </div>
-              <div class="models__label"><span>Gradient boosting</span></div>
+              <div class="models__label"><span>{{t:index.models.boosting}}</span></div>
             </div>
             <div class="models__image">
               <img
@@ -405,7 +374,7 @@
                 class="btn btn_login_link"
                 href="https://dashboard.scroogefrog.ai/signup"
                 target="_blank"
-                >Start a free trial</a
+                >{{t:common.startTrial}}</a
               >
             </div>
           </div>

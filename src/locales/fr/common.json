@@ -1,0 +1,51 @@
+{
+  "logoAlt": "Logo ScroogeFrog AI Antifraud",
+  "startTrial": "Essai gratuit",
+  "closePopup": "Fermer",
+  "header": {
+    "topline": "UTILISEZ VOTRE BUDGET PUBLICITAIRE PLUS INTELLIGEMMENT",
+    "openMenu": "Ouvrir le menu",
+    "menu": {
+      "plans": "Tarifs",
+      "refund": "Remboursement Google Ads",
+      "proc": "Datasets",
+      "faq": "FAQ"
+    },
+    "login": "Inscription / Connexion"
+  },
+  "footer": {
+    "rights": "Tous droits réservés.",
+    "privacy": "Politique de confidentialité",
+    "dpa": "DPA",
+    "terms": "Conditions générales",
+    "contacts": "Contacts",
+    "estonia": "Estonie",
+    "ukraine": "Ukraine",
+    "singapore": "Singapour",
+    "socials": "Réseaux sociaux",
+    "messengers": "Nos messageries"
+  },
+  "cookie": {
+    "banner": "Nous utilisons des cookies pour améliorer votre navigation, proposer du contenu personnalisé et assurer les fonctions essentielles du site. En cliquant sur « Accepter », vous consentez à l’utilisation de tous les cookies. Gérez vos préférences dans « Paramètres ».",
+    "accept": "Accepter",
+    "reject": "Refuser",
+    "settings": "Paramètres",
+    "popupTitle": "Paramètres des cookies",
+    "popupText": "Nous utilisons des cookies pour faciliter votre navigation et assurer certaines fonctions. Vous trouverez ci-dessous des informations détaillées sur tous les cookies, classés par catégorie de consentement. Les cookies classés comme « Strictement nécessaires » sont stockés dans votre navigateur, car ils sont indispensables au fonctionnement de base du site. Nous utilisons également des cookies tiers qui nous aident à analyser votre utilisation du site, à mémoriser vos préférences et à vous proposer des contenus et des publicités pertinents. Ces cookies ne sont stockés dans votre navigateur qu’avec votre consentement préalable. Vous pouvez activer ou désactiver tout ou partie de ces cookies, mais la désactivation de certains d’entre eux peut affecter votre navigation. Pour en savoir plus sur notre utilisation des cookies, consultez notre",
+    "policyLink": "Politique relative aux cookies.",
+    "necessary": "Cookies strictement nécessaires",
+    "alwaysActive": "Toujours actifs",
+    "performance": "Cookies de performance et d’analyse",
+    "targeting": "Cookies de ciblage et de publicité",
+    "functional": "Cookies fonctionnels",
+    "confirm": "Confirmer mes choix",
+    "acceptAll": "Tout accepter",
+    "rejectAll": "Tout refuser"
+  },
+  "popup": {
+    "thanksTitle": "Merci pour votre demande !",
+    "thanksText": "Notre responsable vous contactera",
+    "errorTitle": "Erreur",
+    "errorText": "Veuillez réessayer !"
+  }
+}

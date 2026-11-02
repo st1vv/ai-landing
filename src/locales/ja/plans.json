@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "title": "ScroogeFrog 料金プラン"
+  },
+  "hero": {
+    "solution1": "トラフィックを自動監査 — <br /> <span>ボットと不正を検出</span>"
+  },
+  "list": {
+    "title": "料金プラン",
+    "note": "※安全な決済とトライアルについて <br /> すべての決済は完全に暗号化され、お客様のデータは国際決済システム Stripe によって保護されています。サブスクリプション料金は無料トライアル期間の終了後にのみ請求されるため、まずはシステムをじっくりお試しいただけます。トライアル期間中に解約された場合、料金は一切発生しません。"
+  },
+  "common": {
+    "trial": "14日間無料",
+    "includes": "プラン内容：",
+    "perMonth": "/月",
+    "perYear": "/年",
+    "more": "プランの詳細を見る",
+    "less": "詳細を閉じる",
+    "ticket": "チケットシステム",
+    "refundLetters": "Google Ads 返金申請レター",
+    "mcc": "MCC 連携"
+  },
+  "test": {
+    "label": "Test",
+    "text": "不正チェックを始めるための入門プラン",
+    "sites": "1 サイト",
+    "trafficClicks": "トラフィック監査 20,000 クリック",
+    "models": "カスタムモデル 月1件",
+    "google": "Google アカウント 0件",
+    "adsClicks": "Google Ads 監査 0 クリック"
+  },
+  "lite": {
+    "label": "Lite",
+    "text": "必要最低限の機能を備えたライトプラン",
+    "sites": "3 サイト",
+    "google": "Google アカウント 1件",
+    "adsClicks": "Google Ads 監査 30,000 クリック",
+    "trafficClicks": "トラフィック監査 200,000 クリック",
+    "models": "カスタムモデル 月10件"
+  },
+  "medium": {
+    "label": "Medium",
+    "text": "成長中のチーム向け、標準機能を備えたバランスプラン",
+    "sites": "10 サイト",
+    "google": "Google アカウント 5件",
+    "adsClicks": "Google Ads 監査 300,000 クリック",
+    "trafficClicks": "トラフィック監査 2,000,000 クリック",
+    "models": "カスタムモデル 月100件"
+  },
+  "pro": {
+    "label": "Pro",
+    "text": "高度な機能を備えたプロ向けプラン",
+    "sites": "100 サイト",
+    "google": "Google アカウント 100件",
+    "adsClicks": "Google Ads 監査 3,000,000 クリック",
+    "trafficClicks": "トラフィック監査 20,000,000 クリック",
+    "models": "カスタムモデル 月1,000件",
+    "individual": "個別プランにも対応",
+    "manager": "専任アカウントマネージャー"
+  },
+  "custom": {
+    "label": "Custom",
+    "text": "ニーズに合わせたオーダーメイドプラン",
+    "google": "Google アカウントを無制限に追加",
+    "adsVisitors": "Google Ads 監査で訪問者を無制限にチェック",
+    "domains": "ドメインを無制限にチェック",
+    "trafficVisitors": "トラフィック監査で訪問者を無制限にチェック",
+    "models": "カスタムモデルを毎月無制限に作成",
+    "btn": "担当者に問い合わせる"
+  },
+  "benefits": {
+    "title": "ScroogeFrog の強み",
+    "item1": {
+      "title": "あらゆるトラフィックに対応",
+      "descr": "インプレッション、クリック、リードの不正パターンをチェックできます"
+    },
+    "item2": {
+      "title": "返金申請を自動化",
+      "descr": "広告ネットワークへの返金申請レターの作成をサポートし、収益性を高めます"
+    },
+    "item3": {
+      "title": "リアルタイムの不正検出",
+      "descr": "不正をリアルタイムで検出・ブロックし、すぐに保護します"
+    },
+    "item4": {
+      "title": "スムーズな連携",
+      "descr": "既存の広告システムと簡単に連携できます"
+    },
+    "item5": {
+      "title": "エンタープライズ級のセキュリティ",
+      "descr": "GDPR 基準に準拠した最高水準のセキュリティでデータを守ります"
+    },
+    "item6": {
+      "title": "新規のお客様は無料トライアル",
+      "descr": "初期費用や契約の縛りなしでお試しいただけます"
+    }
+  }
+}

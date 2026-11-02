@@ -1,0 +1,51 @@
+{
+  "logoAlt": "ScroogeFrog AI Antifraud logotype",
+  "startTrial": "Start a free trial",
+  "closePopup": "Close popup",
+  "header": {
+    "topline": "USE YOUR AD BUDGET MORE WISELY",
+    "openMenu": "Open menu",
+    "menu": {
+      "plans": "Subscription plans",
+      "refund": "Google Ads Refund",
+      "proc": "Dataset processor",
+      "faq": "FAQ"
+    },
+    "login": "Sign Up / Sign In"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "dpa": "DPA",
+    "terms": "Terms and Conditions",
+    "contacts": "Contacts",
+    "estonia": "Estonia",
+    "ukraine": "Ukraine",
+    "singapore": "Singapore",
+    "socials": "We in social networks",
+    "messengers": "Our messengers"
+  },
+  "cookie": {
+    "banner": "We use cookies to enhance your browsing experience, serve personalized content and perform essential functions. By clicking 'Accept', you consent to our use of all cookies. Manage your preferences in 'Settings'.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "settings": "Settings",
+    "popupTitle": "Cookie settings",
+    "popupText": "We use cookies to help you navigate efficiently and perform certain functions. You will find detailed information about all cookies under each consent category below. The cookies that are categorized as \"Strictly necessary\" are stored on your browser as they are essential for enabling the basic functionalities of the website. We also use third-party cookies that help us analyze how you use this website, store your preferences, and provide the content and advertisements that are relevant to you. These cookies will only be stored in your browser with your prior consent. You can choose to enable or disable some or all of these cookies but disabling some of them may affect your browsing experience. To find out more about our use of the cookies, check out our",
+    "policyLink": "Cookie Policy.",
+    "necessary": "Strictly Necessary Cookies",
+    "alwaysActive": "Always active",
+    "performance": "Performance and Analytics Cookies",
+    "targeting": "Targeting and Advertising Cookies",
+    "functional": "Functional Cookies",
+    "confirm": "Confirm my choices",
+    "acceptAll": "Accept all",
+    "rejectAll": "Reject all"
+  },
+  "popup": {
+    "thanksTitle": "Thank you for your request!",
+    "thanksText": "Our manager will contact you",
+    "errorTitle": "Error",
+    "errorText": "Try again!"
+  }
+}

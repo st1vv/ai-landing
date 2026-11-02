@@ -68,6 +68,11 @@
 		backdrop-filter: blur(rem(25));
 		overflow: hidden;
 
+		// Выпадающий список языков не должен обрезаться
+		@media (min-width: $tablet) {
+			overflow: visible;
+		}
+
 		align-items: center;
 		justify-content: space-between;
 
@@ -324,6 +329,114 @@
 			&:hover {
 				color: #6fbe3e;
 				text-shadow: 0 0 4px rgba(0, 0, 0, 1);
+			}
+		}
+	}
+}
+
+//====================================================================================================
+
+.lang-switcher {
+	position: relative;
+
+	&__current {
+		display: flex;
+		align-items: center;
+		gap: rem(6);
+		font-weight: 500;
+		font-size: rem(16);
+		color: #fff;
+		transition: color 0.3s ease 0s;
+
+		&::after {
+			content: "";
+			width: rem(10);
+			height: rem(10);
+			background: url("@img/icons/menu-arrow.svg") 50% / 100% no-repeat;
+			transition: transform 0.3s ease 0s;
+		}
+
+		@media (max-width: $pc) {
+			font-size: rem(15);
+		}
+
+		@media (max-width: $tablet) {
+			display: none;
+		}
+	}
+
+	&__list {
+		@media (min-width: $tablet) {
+			position: absolute;
+			top: 100%;
+			left: 50%;
+			z-index: 10;
+			min-width: rem(70);
+			margin-top: rem(10);
+			padding: rem(8) 0;
+			background: #1c1c1c;
+			border-radius: rem(12);
+			box-shadow: 0 0 rem(10) rgba(0, 0, 0, 0.6);
+			transform: translate(-50%, rem(-5));
+			opacity: 0;
+			visibility: hidden;
+			transition: all 0.3s ease 0s;
+
+			// Мостик, чтобы список не закрывался при переводе курсора
+			&::before {
+				content: "";
+				position: absolute;
+				bottom: 100%;
+				left: 0;
+				width: 100%;
+				height: rem(10);
+			}
+		}
+
+		@media (max-width: $tablet) {
+			display: flex;
+			justify-content: center;
+			gap: rem(20);
+		}
+	}
+
+	@media (min-width: $tablet) {
+		&:hover,
+		&:focus-within {
+			.lang-switcher__list {
+				opacity: 1;
+				visibility: visible;
+				transform: translate(-50%, 0);
+			}
+
+			.lang-switcher__current::after {
+				transform: rotate(180deg);
+			}
+		}
+	}
+
+	&__link {
+		display: block;
+		font-weight: 500;
+		font-size: rem(16);
+		text-align: center;
+		transition: color 0.3s ease 0s;
+
+		@media (min-width: $tablet) {
+			padding: rem(6) rem(16);
+		}
+
+		@media (max-width: $tablet) {
+			font-size: rem(18);
+		}
+
+		&_current {
+			color: #6fbe3e;
+		}
+
+		@media (any-hover: hover) {
+			&:hover {
+				color: #6fbe3e;
 			}
 		}
 	}

@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="en">
-  @@include('html/head.html', { "title":"ScroogeFrog Google Ads Refund" })
+<html lang="{{lang}}">
+  @@include('html/head.html', { "title":"{{t:refund.meta.title}}" })
 
   <body>
     <script>
@@ -10,94 +10,7 @@
       }
     </script>
     <div class="wrapper">
-      <header class="header" data-da=".page, 992, 0">
-        <div class="header__top top-header" data-lp>
-          <div class="top-header__container">
-            <a class="top-header__descr" href="#offer"
-              >USE YOUR AD BUDGET MORE WISELY</a
-            >
-          </div>
-        </div>
-        <div class="header__bottom bottom-header" data-lp>
-          <div class="bottom-header__container">
-            <div class="bottom-header__wrapper" data-spollers>
-              <a class="bottom-header__logo" href="/">
-                <img
-                  src="@img/logo.svg"
-                  width="192"
-                  height="43"
-                  alt="ScroogeFrog AI Antifraud logotype"
-                />
-              </a>
-              <!-- <div class="producthunt__wrap">
-                <a
-                  href="https://www.producthunt.com/products/scroogefrog-ai-antifraud?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-scroogefrog-ai-antifraud-2"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  ><img
-                    alt="ScroogeFrog AI Antifraud  - AI ad fraud detection that protects your marketing budget  | Product Hunt"
-                    width="250"
-                    height="54"
-                    class="producthunt__logo"
-                    src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1285122&amp;theme=dark&amp;t=1792399565284"
-                /></a>
-              </div> -->
-              <button
-                class="bottom-header__icon icon-menu"
-                data-spoller="992,max"
-                type="button"
-                aria-label="Open menu"
-              >
-                <span></span>
-              </button>
-              <div class="bottom-header__menu menu">
-                <nav class="menu__body">
-                  <ul class="menu__list">
-                    <!-- <li class="menu__item producthunt__menu">
-                      <a
-                        href="https://www.producthunt.com/products/scroogefrog-ai-antifraud?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-scroogefrog-ai-antifraud-2"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        ><img
-                          alt="ScroogeFrog AI Antifraud  - AI ad fraud detection that protects your marketing budget  | Product Hunt"
-                          width="250"
-                          height="54"
-                          class="producthunt__logo"
-                          src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1285122&amp;theme=dark&amp;t=1792399565284"
-                      /></a>
-                    </li> -->
-                    <li class="menu__item">
-                      <a class="menu__link" href="plans.html#plans"
-                        >Subscription plans</a
-                      >
-                    </li>
-                    <li class="menu__item">
-                      <a class="menu__link menu__link_current" href="google-ads-refund.html">Google Ads Refund</a>
-                    </li>
-                    <li class="menu__item">
-                      <a class="menu__link" href="proc.html">Dataset processor</a>
-                    </li>
-                    <li class="menu__item">
-                      <a class="menu__link" href="faq.html">FAQ</a>
-                    </li>
-                    <!-- <li class="menu__item">
-                      <a class="menu__link" href="#offer">Contact us</a>
-                    </li> -->
-                  </ul>
-      
-                  <a
-                    class="btn-green menu__login btn_login_link"
-                    href="https://dashboard.scroogefrog.ai/signup"
-                    target="_blank"
-                  >
-                    <span class="menu__login_sign-up">Sign Up / Sign In</span>
-                  </a>
-                </nav>
-              </div>
-            </div>
-          </div>
-        </div>
-      </header>
+      @@include('html/header.html')
       <main class="page refund-page">
         <section class="refund-hero">
           <img
@@ -115,21 +28,18 @@
           <div class="refund-hero__container">
             <div class="refund-hero__body">
               <h1 class="refund-hero__title" data-reveal>
-                Tired of paying <br />
-                Google for bot traffic?
+                {{t:refund.hero.title}}
               </h1>
-              <p class="refund-hero__subtitle" data-reveal>Make Google pay it back!</p>
+              <p class="refund-hero__subtitle" data-reveal>{{t:refund.hero.subtitle}}</p>
               <p class="refund-hero__text" data-reveal>
-                We track invalid traffic in real time and build the exact
-                evidence file Google Ads Support requires to credit your
-                account
+                {{t:refund.hero.text}}
               </p>
               <div class="refund-hero__actions" data-reveal>
                 <a
                   class="refund-hero__btn btn btn-arrow btn_login_link"
                   href="https://dashboard.scroogefrog.ai/signup"
                   target="_blank"
-                  >Start a free trial
+                  >{{t:common.startTrial}}
                   <svg
                     class="btn-arrow__icon"
                     width="10"
@@ -157,7 +67,7 @@
                       />
                     </svg>
                   </span>
-                  <span class="demo-link__text">Watch demo</span>
+                  <span class="demo-link__text">{{t:refund.hero.demo}}</span>
                 </a>
               </div>
             </div>
@@ -167,8 +77,7 @@
                   class="refund-hero__feature-icon refund-hero__feature-icon_compliant"
                 ></span>
                 <p class="refund-hero__feature-text">
-                  <span>Compliant data:</span>
-                  Google-ready evidence files
+                  {{t:refund.hero.feature1}}
                 </p>
               </li>
               <li class="refund-hero__feature" data-reveal>
@@ -176,8 +85,7 @@
                   class="refund-hero__feature-icon refund-hero__feature-icon_setup"
                 ></span>
                 <p class="refund-hero__feature-text">
-                  <span>Fast setup:</span>
-                  Install tracking in 2 minutes
+                  {{t:refund.hero.feature2}}
                 </p>
               </li>
               <li class="refund-hero__feature" data-reveal>
@@ -185,8 +93,7 @@
                   class="refund-hero__feature-icon refund-hero__feature-icon_risk"
                 ></span>
                 <p class="refund-hero__feature-text">
-                  <span>Risk-free:</span>
-                  14-day free trial
+                  {{t:refund.hero.feature3}}
                 </p>
               </li>
             </ul>
@@ -206,22 +113,21 @@
           />
           <div class="refund-calc__container">
             <h2 class="refund-calc__title refund-title" data-reveal>
-              How much could you return from Google?
+              {{t:refund.calc.title}}
             </h2>
             <p class="refund-calc__descr" data-reveal>
-              Based on average 14% invalid click rates in paid search
-              documented by the University of Baltimore
+              {{t:refund.calc.descr}}
             </p>
             <p class="refund-calc__label" data-reveal>
-              Enter your approximate monthly Google Ads budget:
+              {{t:refund.calc.label}}
             </p>
             <div class="refund-calc__cards">
               <div class="refund-calc__card calc-card" data-reveal>
                 <label class="calc-card__title" for="refund-budget"
-                  >Monthly ad spend</label
+                  >{{t:refund.calc.spendTitle}}</label
                 >
                 <div class="calc-card__value" data-refund-calc-spend>
-                  $5,800
+                  {{t:refund.calc.spendValue}}
                 </div>
                 <input
                   class="calc-card__range"
@@ -234,8 +140,8 @@
                   data-refund-calc-range
                 />
                 <div class="calc-card__limits">
-                  <span>$1,000</span>
-                  <span>$50,000</span>
+                  <span>{{t:refund.calc.min}}</span>
+                  <span>{{t:refund.calc.max}}</span>
                 </div>
               </div>
               <div
@@ -244,19 +150,19 @@
                 data-refund-calc-rate="0.14"
               >
                 <div class="calc-card__title">
-                  Estimated monthly invalid traffic cost
+                  {{t:refund.calc.lossTitle}}
                 </div>
                 <div
                   class="calc-card__value calc-card__value_red"
                   data-refund-calc-loss
                 >
-                  $812
+                  {{t:refund.calc.lossValue}}
                 </div>
                 <div class="calc-card__bar">
                   <span class="calc-card__bar-fill"></span>
                 </div>
                 <div class="calc-card__caption">
-                  14% estimated invalid clicks
+                  {{t:refund.calc.caption}}
                 </div>
               </div>
             </div>
@@ -265,7 +171,7 @@
               data-reveal
               href="https://dashboard.scroogefrog.ai/signup"
               target="_blank"
-              >Start a free trial
+              >{{t:common.startTrial}}
               <svg
                 class="btn-arrow__icon"
                 width="10"
@@ -285,22 +191,20 @@
         <section class="refund-steps">
           <div class="refund-steps__container">
             <h2 class="refund-steps__title refund-title" data-reveal>
-              4 easy steps to your <br />
-              Google Ads refund
+              {{t:refund.steps.title}}
             </h2>
             <ol class="refund-steps__grid">
               <li class="refund-step" data-reveal>
                 <div class="refund-step__head">
                   <span class="refund-step__badge refund-step__badge_1"></span>
-                  <span class="refund-step__num">Step 1</span>
+                  <span class="refund-step__num">{{t:refund.steps.step1.num}}</span>
                 </div>
-                <h3 class="refund-step__title">Connect &amp; Select Campaigns</h3>
+                <h3 class="refund-step__title">{{t:refund.steps.step1.title}}</h3>
                 <p class="refund-step__text">
-                  Link your Google Ads account and choose the exact campaigns
-                  you want to audit
+                  {{t:refund.steps.step1.text}}
                 </p>
                 <div class="refund-step__widget step-account">
-                  <div class="step-account__title">Google Ads Account</div>
+                  <div class="step-account__title">{{t:refund.steps.step1.account}}</div>
                   <ul class="step-account__list">
                     <li class="step-account__item">
                       <img
@@ -309,7 +213,7 @@
                         height="15"
                         alt=""
                       />
-                      Search Campaign
+                      {{t:refund.steps.step1.campaign1}}
                     </li>
                     <li class="step-account__item">
                       <img
@@ -318,7 +222,7 @@
                         height="15"
                         alt=""
                       />
-                      Display Campaign
+                      {{t:refund.steps.step1.campaign2}}
                     </li>
                   </ul>
                 </div>
@@ -326,20 +230,18 @@
               <li class="refund-step" data-reveal>
                 <div class="refund-step__head">
                   <span class="refund-step__badge refund-step__badge_2"></span>
-                  <span class="refund-step__num">Step 2</span>
+                  <span class="refund-step__num">{{t:refund.steps.step2.num}}</span>
                 </div>
                 <h3 class="refund-step__title">
-                  Collect Traffic Data (1–3 Weeks)
+                  {{t:refund.steps.step2.title}}
                 </h3>
                 <p class="refund-step__text">
-                  Allow the system 1 to 3 weeks to accumulate sufficient
-                  <br class="refund-step__br" />
-                  click data based on your traffic volume
+                  {{t:refund.steps.step2.text}}
                 </p>
                 <div class="refund-step__widget step-progress">
                   <div class="step-progress__labels">
-                    <span>Traffic monitoring</span>
-                    <span class="step-progress__status">Collecting data...</span>
+                    <span>{{t:refund.steps.step2.monitoring}}</span>
+                    <span class="step-progress__status">{{t:refund.steps.step2.status}}</span>
                   </div>
                   <div class="step-progress__bar">
                     <span class="step-progress__fill"></span>
@@ -349,17 +251,16 @@
               <li class="refund-step" data-reveal>
                 <div class="refund-step__head">
                   <span class="refund-step__badge refund-step__badge_3"></span>
-                  <span class="refund-step__num">Step 3</span>
+                  <span class="refund-step__num">{{t:refund.steps.step3.num}}</span>
                 </div>
-                <h3 class="refund-step__title">Generate Your Refund Report</h3>
+                <h3 class="refund-step__title">{{t:refund.steps.step3.title}}</h3>
                 <p class="refund-step__text">
-                  Open the Google Ads Refund tab in your dashboard and export
-                  your structured dispute file in one click
+                  {{t:refund.steps.step3.text}}
                 </p>
                 <div class="refund-step__widget step-file">
                   <div class="step-file__info">
                     <span class="step-file__name">Traffic_Audit.csv</span>
-                    <span class="step-file__type">Evidence report</span>
+                    <span class="step-file__type">{{t:refund.steps.step3.fileType}}</span>
                   </div>
                   <span class="step-file__download"></span>
                 </div>
@@ -367,19 +268,17 @@
               <li class="refund-step" data-reveal>
                 <div class="refund-step__head">
                   <span class="refund-step__badge refund-step__badge_4"></span>
-                  <span class="refund-step__num">Step 4</span>
+                  <span class="refund-step__num">{{t:refund.steps.step4.num}}</span>
                 </div>
                 <h3 class="refund-step__title">
-                  Send to Google &amp; Add Us as Co-Recipient
+                  {{t:refund.steps.step4.title}}
                 </h3>
                 <p class="refund-step__text">
-                  Send the evidence to Google Ads Support and copy our team on
-                  the request. We stay on the thread to support your claim until
-                  resolution
+                  {{t:refund.steps.step4.text}}
                 </p>
                 <div class="refund-step__widget step-mail">
-                  <div class="step-mail__to">Google Ads Support</div>
-                  <div class="step-mail__cc">CC: ScroogeFrog Support</div>
+                  <div class="step-mail__to">{{t:refund.steps.step4.to}}</div>
+                  <div class="step-mail__cc">{{t:refund.steps.step4.cc}}</div>
                 </div>
               </li>
             </ol>
@@ -394,8 +293,7 @@
           />
           <div class="refund-verified__container">
             <h2 class="refund-verified__title refund-title" data-reveal>
-              Verified <br class="refund-verified__br" />
-              Google Ads Refund
+              {{t:refund.verified.title}}
             </h2>
             <div class="refund-verified__frame" data-reveal="zoom">
               <img
@@ -410,7 +308,7 @@
                   width="1650"
                   height="1103"
                   loading="lazy"
-                  alt="Google Ads Support letter confirming a $3,900 USD credit for invalid traffic"
+                  alt="{{t:refund.verified.imageAlt}}"
                 />
                 <img
                   class="refund-verified__connector"
@@ -450,14 +348,13 @@
                 />
                 <div class="refund-cta__content">
                   <h2 class="refund-cta__title">
-                    Find Out How Much <br />
-                    Google Owes You Right Now
+                    {{t:refund.cta.title}}
                   </h2>
                   <a
                     class="refund-cta__btn btn btn-arrow btn_login_link"
                     href="https://dashboard.scroogefrog.ai/signup"
                     target="_blank"
-                    >Start a free trial
+                    >{{t:common.startTrial}}
                     <svg
                       class="btn-arrow__icon"
                       width="10"
@@ -483,8 +380,7 @@
                     alt=""
                   />
                   <p class="refund-cta__text">
-                    One refund request <br class="refund-cta__br" />
-                    every 2 months
+                    {{t:refund.cta.item1}}
                   </p>
                 </li>
                 <li class="refund-cta__item" data-reveal>
@@ -496,8 +392,7 @@
                     alt=""
                   />
                   <p class="refund-cta__text">
-                    Three reports <br class="refund-cta__br" />
-                    ready in 10 minutes
+                    {{t:refund.cta.item2}}
                   </p>
                 </li>
                 <li class="refund-cta__item" data-reveal>
@@ -509,8 +404,7 @@
                     alt=""
                   />
                   <p class="refund-cta__text">
-                    Full 60-day <br class="refund-cta__br" />
-                    audit window
+                    {{t:refund.cta.item3}}
                   </p>
                 </li>
               </ul>
@@ -519,13 +413,10 @@
             <div class="refund-files">
               <div class="refund-files__content" data-reveal>
                 <h2 class="refund-files__title">
-                  Manage &amp; track <br />
-                  your refund files
+                  {{t:refund.files.title}}
                 </h2>
                 <p class="refund-files__text">
-                  All generated audit files are archived in your dashboard and
-                  ready for instant export, with automated copies routed
-                  directly to your registered email
+                  {{t:refund.files.text}}
                 </p>
               </div>
               <div class="refund-files__preview" data-reveal="zoom">
@@ -535,7 +426,7 @@
                   width="1562"
                   height="478"
                   loading="lazy"
-                  alt="All reports table in the ScroogeFrog dashboard"
+                  alt="{{t:refund.files.imageAlt}}"
                 />
               </div>
             </div>
@@ -554,11 +445,11 @@
             alt=""
           />
           <div class="refund-demo__container" id="demo">
-            <h2 class="refund-demo__title refund-title" data-reveal>See how it works</h2>
+            <h2 class="refund-demo__title refund-title" data-reveal>{{t:refund.demo.title}}</h2>
             <div class="refund-demo__frame" data-refund-video data-reveal="zoom">
               <video
                 class="refund-demo__video"
-                src="video/how-it-works.mp4"
+                src="{{root}}video/how-it-works.mp4"
                 poster="@img/refund/how-it-works.jpg"
                 width="1920"
                 height="1080"
@@ -571,7 +462,7 @@
               <button
                 class="refund-demo__play"
                 type="button"
-                aria-label="Play video"
+                aria-label="{{t:refund.demo.play}}"
               >
                 <svg
                   width="28"
@@ -604,20 +495,17 @@
               />
               <div class="refund-support__content" data-reveal>
                 <p class="refund-support__label">
-                  Our managers stay with you throughout the whole refund
-                  process
+                  {{t:refund.support.label}}
                 </p>
-                <h2 class="refund-support__title">Support at every step</h2>
+                <h2 class="refund-support__title">{{t:refund.support.title}}</h2>
                 <p class="refund-support__text">
-                  From setup and data collection to refund report generation and
-                  communication with Google Ads Support — our team helps you at
-                  every stage
+                  {{t:refund.support.text}}
                 </p>
                 <a
                   class="refund-support__btn btn btn-arrow"
                   href="https://t.me/ai_scroogefrog"
                   target="_blank"
-                  >Contact Natalia
+                  >{{t:refund.support.btn}}
                   <svg
                     class="btn-arrow__icon"
                     width="10"
@@ -639,12 +527,12 @@
                     width="211"
                     height="211"
                     loading="lazy"
-                    alt="Natalia, Sales Manager"
+                    alt="{{t:refund.support.photoAlt}}"
                   />
                 </div>
                 <div class="refund-support__person">
-                  <span class="refund-support__name">Natalia</span>
-                  <span class="refund-support__position">Sales Manager</span>
+                  <span class="refund-support__name">{{t:refund.support.name}}</span>
+                  <span class="refund-support__position">{{t:refund.support.position}}</span>
                 </div>
               </div>
             </div>
@@ -669,19 +557,18 @@
                 width="1251"
                 height="1024"
                 loading="lazy"
-                alt="ScroogeFrog traffic quality dashboard"
+                alt="{{t:refund.final.imageAlt}}"
               />
             </div>
             <div class="refund-final__content" data-reveal>
               <h2 class="refund-final__title refund-title">
-                Find Out How Much <br />
-                Google Owes You
+                {{t:refund.final.title}}
               </h2>
               <a
                 class="refund-final__btn btn btn-arrow btn_login_link"
                 href="https://dashboard.scroogefrog.ai/signup"
                 target="_blank"
-                >Start a free trial
+                >{{t:common.startTrial}}
                 <svg
                   class="btn-arrow__icon"
                   width="10"

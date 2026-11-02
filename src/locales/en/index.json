@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "ScroogeFrog AI Antifraud"
+  },
+  "hero": {
+    "slide1": {
+      "title": "ScroogeFrog AI — a platform that helps you <span>save your advertising budget</span>",
+      "descr": "Traffic Audit, Google Ads Audit, and AI-powered recommendations — <span>all in one place, easy to understand, and showing you the real quality of the traffic you’re paying for</span>"
+    },
+    "slide2": {
+      "title": "Losing money? We’ll quickly show you where it’s going — <span>and how to stop it</span>",
+      "problem1": "Your budget is disappearing, <br /> but <span>you’re not getting any leads</span>",
+      "problem2": "The reports are complicated — <span>and no one actually reads them</span>",
+      "problem3": "Bots and fake clicks are <br /> <span>eating up your monthly budget</span>",
+      "problem4": "And you’re not even sure <br /> <span>your agency is being honest</span>"
+    },
+    "slide3": {
+      "title": "The solution: transparency and automation — <span>fully customized for you</span>",
+      "solution1": "Automatic traffic audit — <br /> <span>we detect bots and fraud</span>",
+      "solution2": "Google Ads Audit — <br /> <span>see which campaigns are eating up your budget</span>",
+      "solution3": "Custom solution just for your traffic — <span>clear action steps on what to turn off or optimize</span>"
+    }
+  },
+  "interface": {
+    "title": "The interface <span>anyone can understand</span>",
+    "descr": "A simple, intuitive dashboard:<span> add tracking codes and get a clear, annotated report. You stay in control of your budget</span>",
+    "item1": "8% of traffic <br /> identified as bots",
+    "item2": "AI recommendation: Pause keyword_4 and keyword_7",
+    "item3": "campaign_5 — <br /> abnormal activity detected"
+  },
+  "solutions": {
+    "stepLabel": "Step",
+    "title": "Complex data, simple solutions",
+    "descr": "<span>ScroogeFrog turns advertising reports into clear steps:</span> where the problem is, what to fix, and how it protects your budget",
+    "step1": {
+      "title": "Create",
+      "descr": "Sign up, set up your account, and add your data"
+    },
+    "step2": {
+      "title": "Install",
+      "descr": "Place the antifraud tracking codes on your website"
+    },
+    "step3": {
+      "title": "Optimize",
+      "descr": "AI detects fraud, shows what to fix, and helps you optimize your campaigns"
+    }
+  },
+  "libs": {
+    "title": "Libraries we use to train models:"
+  },
+  "models": {
+    "title": "What ML models do we use?",
+    "lstm": "Long Short-Term Memory Network (LSTM)",
+    "boosting": "Gradient boosting"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "logoAlt": "ScroogeFrog AI Antifraud ロゴ",
+  "startTrial": "無料トライアルを開始",
+  "closePopup": "閉じる",
+  "header": {
+    "topline": "広告予算を、もっと賢く使う",
+    "openMenu": "メニューを開く",
+    "menu": {
+      "plans": "料金プラン",
+      "refund": "Google Ads 返金",
+      "proc": "データセット処理",
+      "faq": "FAQ"
+    },
+    "login": "新規登録 / ログイン"
+  },
+  "footer": {
+    "rights": "無断転載を禁じます。",
+    "privacy": "プライバシーポリシー",
+    "dpa": "DPA",
+    "terms": "利用規約",
+    "contacts": "お問い合わせ",
+    "estonia": "エストニア",
+    "ukraine": "ウクライナ",
+    "singapore": "シンガポール",
+    "socials": "SNS",
+    "messengers": "メッセンジャー"
+  },
+  "cookie": {
+    "banner": "当サイトでは、閲覧体験の向上、パーソナライズされたコンテンツの表示、基本機能の提供のために Cookie を使用しています。「同意する」をクリックすると、すべての Cookie の使用に同意したものとみなされます。設定は「設定」から変更できます。",
+    "accept": "同意する",
+    "reject": "拒否する",
+    "settings": "設定",
+    "popupTitle": "Cookie 設定",
+    "popupText": "当サイトでは、快適にご利用いただくため、また一部の機能を提供するために Cookie を使用しています。各 Cookie の詳細は、以下の同意カテゴリーごとにご確認いただけます。「必須」に分類される Cookie は、サイトの基本機能に不可欠なため、お使いのブラウザに保存されます。また、サイトの利用状況の分析、設定の保存、お客様に関連性の高いコンテンツや広告の表示のために、サードパーティの Cookie も使用しています。これらの Cookie は、お客様の事前の同意がある場合にのみブラウザに保存されます。Cookie の一部またはすべてを有効・無効にできますが、一部を無効にすると閲覧体験に影響する場合があります。Cookie の利用について詳しくは、",
+    "policyLink": "Cookie ポリシーをご覧ください。",
+    "necessary": "必須 Cookie",
+    "alwaysActive": "常に有効",
+    "performance": "パフォーマンス・分析 Cookie",
+    "targeting": "ターゲティング・広告 Cookie",
+    "functional": "機能性 Cookie",
+    "confirm": "選択内容を保存",
+    "acceptAll": "すべて同意",
+    "rejectAll": "すべて拒否"
+  },
+  "popup": {
+    "thanksTitle": "お問い合わせありがとうございます！",
+    "thanksText": "担当者よりご連絡いたします",
+    "errorTitle": "エラー",
+    "errorText": "もう一度お試しください"
+  }
+}

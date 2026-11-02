@@ -1,0 +1,51 @@
+{
+  "logoAlt": "Logo von ScroogeFrog AI Antifraud",
+  "startTrial": "Kostenlos testen",
+  "closePopup": "Schließen",
+  "header": {
+    "topline": "SETZEN SIE IHR WERBEBUDGET KLÜGER EIN",
+    "openMenu": "Menü öffnen",
+    "menu": {
+      "plans": "Preise",
+      "refund": "Google Ads Refund",
+      "proc": "Datensatz-Analyse",
+      "faq": "FAQ"
+    },
+    "login": "Registrieren / Login"
+  },
+  "footer": {
+    "rights": "Alle Rechte vorbehalten.",
+    "privacy": "Datenschutzerklärung",
+    "dpa": "AVV (DPA)",
+    "terms": "AGB",
+    "contacts": "Kontakt",
+    "estonia": "Estland",
+    "ukraine": "Ukraine",
+    "singapore": "Singapur",
+    "socials": "Wir in sozialen Netzwerken",
+    "messengers": "Unsere Messenger"
+  },
+  "cookie": {
+    "banner": "Wir verwenden Cookies, um Ihr Surferlebnis zu verbessern, personalisierte Inhalte bereitzustellen und grundlegende Funktionen zu ermöglichen. Mit einem Klick auf „Akzeptieren“ stimmen Sie der Verwendung aller Cookies zu. Ihre Auswahl können Sie unter „Einstellungen“ anpassen.",
+    "accept": "Akzeptieren",
+    "reject": "Ablehnen",
+    "settings": "Einstellungen",
+    "popupTitle": "Cookie-Einstellungen",
+    "popupText": "Wir verwenden Cookies, damit Sie unsere Website bequem nutzen können und bestimmte Funktionen zur Verfügung stehen. Ausführliche Informationen zu allen Cookies finden Sie unten in der jeweiligen Kategorie. Cookies der Kategorie „Unbedingt erforderlich“ werden in Ihrem Browser gespeichert, da sie für die grundlegenden Funktionen der Website notwendig sind. Außerdem verwenden wir Cookies von Drittanbietern, die uns helfen zu analysieren, wie Sie diese Website nutzen, Ihre Einstellungen zu speichern und Ihnen relevante Inhalte und Werbung anzuzeigen. Diese Cookies werden nur mit Ihrer vorherigen Einwilligung in Ihrem Browser gespeichert. Sie können einige oder alle dieser Cookies aktivieren oder deaktivieren. Das Deaktivieren einiger Cookies kann jedoch Ihr Surferlebnis beeinträchtigen. Weitere Informationen finden Sie in unserer",
+    "policyLink": "Cookie-Richtlinie.",
+    "necessary": "Unbedingt erforderliche Cookies",
+    "alwaysActive": "Immer aktiv",
+    "performance": "Leistungs- und Analyse-Cookies",
+    "targeting": "Targeting- und Werbe-Cookies",
+    "functional": "Funktionale Cookies",
+    "confirm": "Auswahl bestätigen",
+    "acceptAll": "Alle akzeptieren",
+    "rejectAll": "Alle ablehnen"
+  },
+  "popup": {
+    "thanksTitle": "Vielen Dank für Ihre Anfrage!",
+    "thanksText": "Unser Manager meldet sich bei Ihnen",
+    "errorTitle": "Fehler",
+    "errorText": "Bitte versuchen Sie es erneut!"
+  }
+}

@@ -1,0 +1,29 @@
+// Шрифт для японского. Отдельный файл, т.к. @font-face Noto Sans JP весят ~100 КБ —
+// подключается только на японских страницах (styles в gulp/config/i18n.js)
+// Файлы шрифта копирует задача fontsLang (gulp/tasks/fonts.js)
+@import "../../node_modules/@fontsource-variable/noto-sans-jp/index";
+
+// Латиница остаётся в Poppins, иероглифы и кана — Noto Sans JP
+html:lang(ja) {
+	body,
+	input,
+	button,
+	textarea {
+		font-family: Poppins, "Noto Sans JP Variable", sans-serif;
+	}
+
+	body {
+		line-break: strict;
+		// Перенос по смысловым фразам, а не посреди слова (Chrome 119+)
+		word-break: auto-phrase;
+	}
+
+	// В японском нет курсива (браузер рисует искусственный наклон) и выравнивания по ширине
+	.interface-item__cap {
+		font-style: normal;
+	}
+
+	.hero-proc__descr {
+		text-align: left;
+	}
+}

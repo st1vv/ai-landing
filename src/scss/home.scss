@@ -1791,7 +1791,8 @@
 		}
 	}
 	&::after {
-		content: "Step " counter(num);
+		// Слово «Step» переводится: data-step-label в index.html
+		content: attr(data-step-label) " " counter(num);
 		position: absolute;
 		top: 0;
 		left: 50%;

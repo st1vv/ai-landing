@@ -1,6 +1,9 @@
 import { _slideUp, _slideToggle, scrollToAnchor } from "./functions.js";
 import { flsModules } from "./modules.js";
 
+// Корень сайта относительно app.min.js — чтобы пути работали и из языковых подпапок (/uk/, /de/ ...)
+const siteRoot = new URL("../", document.currentScript?.src || window.location.href);
+
 window.addEventListener("scroll", () => {
   const bottomHeaderHeight =
     document.querySelector(".bottom-header").clientHeight;
@@ -35,7 +38,7 @@ if (document.querySelector(".form-offer")) {
   sendForm.addEventListener("submit", async function sendFormFunc(e) {
     e.preventDefault();
     const formData = new FormData(sendForm);
-    let response = await fetch("files/sendmail.php", {
+    let response = await fetch(new URL("files/sendmail.php", siteRoot), {
       method: "POST",
       body: formData,
     });
@@ -115,9 +118,10 @@ if (document.querySelector(".plan")) {
         item.style.display = isHidden ? "flex" : "none";
       });
 
+      // Тексты кнопки берутся из data-атрибутов (переводятся в словарях)
       toggleBtn.textContent = isHidden
-        ? "Less about the plan"
-        : "More about the plan";
+        ? toggleBtn.dataset.textLess || "Less about the plan"
+        : toggleBtn.dataset.textMore || "More about the plan";
     });
   });
 }
@@ -164,4 +168,5 @@ if (document.querySelector(".plan")) {
 })([
   ".menu__link",
   ".btn_login_link",
+  ".lang-switcher__link",
 ]);

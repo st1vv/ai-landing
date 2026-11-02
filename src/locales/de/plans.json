@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "title": "ScroogeFrog – Preise und Tarife"
+  },
+  "hero": {
+    "solution1": "Automatisches Traffic-Audit – <br /> <span>wir erkennen Bots und Betrug</span>"
+  },
+  "list": {
+    "title": "Tarife",
+    "note": "*Sichere Zahlungen und Testphase <br /> Alle Finanztransaktionen sind vollständig verschlüsselt, und Ihre Daten werden durch das internationale Zahlungssystem Stripe geschützt. Die Abogebühr wird erst nach Ende Ihrer kostenlosen Testphase berechnet – so können Sie unser System zuerst in Ruhe testen. Wenn Sie Ihr Abo während der Testphase kündigen, wird keine Zahlung ausgeführt."
+  },
+  "common": {
+    "trial": "14 Tage gratis",
+    "includes": "Im Tarif enthalten:",
+    "perMonth": "/Monat",
+    "perYear": "/Jahr",
+    "more": "Mehr zum Tarif",
+    "less": "Weniger anzeigen",
+    "ticket": "Ticketsystem",
+    "refundLetters": "Refund-Anträge für Google Ads",
+    "mcc": "MCC-Anbindung möglich"
+  },
+  "test": {
+    "label": "Test",
+    "text": "Einstiegstarif zur Betrugsprüfung",
+    "sites": "1 Website",
+    "trafficClicks": "20.000 Klicks für das Traffic-Audit",
+    "models": "1 individuelles Modell pro Monat",
+    "google": "0 Google-Konten",
+    "adsClicks": "0 Klicks für das Google-Ads-Audit"
+  },
+  "lite": {
+    "label": "Lite",
+    "text": "Einfacher Tarif mit den wichtigsten Funktionen",
+    "sites": "3 Websites",
+    "google": "1 Google-Konto",
+    "adsClicks": "30.000 Klicks für das Google-Ads-Audit",
+    "trafficClicks": "200.000 Klicks für das Traffic-Audit",
+    "models": "10 individuelle Modelle pro Monat"
+  },
+  "medium": {
+    "label": "Medium",
+    "text": "Ausgewogener Tarif mit Standardfunktionen für wachsende Teams",
+    "sites": "10 Websites",
+    "google": "5 Google-Konten",
+    "adsClicks": "300.000 Klicks für das Google-Ads-Audit",
+    "trafficClicks": "2.000.000 Klicks für das Traffic-Audit",
+    "models": "100 individuelle Modelle pro Monat"
+  },
+  "pro": {
+    "label": "Pro",
+    "text": "Profi-Tarif mit erweiterten Funktionen",
+    "sites": "100 Websites",
+    "google": "100 Google-Konten",
+    "adsClicks": "3.000.000 Klicks für das Google-Ads-Audit",
+    "trafficClicks": "20.000.000 Klicks für das Traffic-Audit",
+    "models": "1.000 individuelle Modelle pro Monat",
+    "individual": "Individueller Tarif verfügbar",
+    "manager": "Persönlicher Account Manager"
+  },
+  "custom": {
+    "label": "Custom",
+    "text": "Ein Tarif nach Ihren Anforderungen",
+    "google": "Unbegrenzt viele Google-Konten",
+    "adsVisitors": "Unbegrenzt viele Besucher im Google-Ads-Audit",
+    "domains": "Unbegrenzt viele Domains prüfen",
+    "trafficVisitors": "Unbegrenzt viele Besucher im Traffic-Audit",
+    "models": "Unbegrenzt viele individuelle Modelle pro Monat",
+    "btn": "Manager kontaktieren"
+  },
+  "benefits": {
+    "title": "Ihre Vorteile",
+    "item1": {
+      "title": "Jeder Traffic wird unterstützt",
+      "descr": "Prüft Impressionen, Klicks und Leads auf Betrugsmuster"
+    },
+    "item2": {
+      "title": "Automatische Refund-Anträge",
+      "descr": "Unterstützung bei Refund-Anträgen an Werbenetzwerke – für mehr Rentabilität"
+    },
+    "item3": {
+      "title": "Betrugserkennung in Echtzeit",
+      "descr": "Betrug in Echtzeit erkennen und blockieren – für sofortigen Schutz"
+    },
+    "item4": {
+      "title": "Nahtlose Integration",
+      "descr": "Unsere Lösung lässt sich einfach in Ihre bestehenden Werbesysteme integrieren"
+    },
+    "item5": {
+      "title": "Datensicherheit auf Enterprise-Niveau",
+      "descr": "Höchste Sicherheitsstandards gemäß DSGVO zum Schutz Ihrer Daten"
+    },
+    "item6": {
+      "title": "Kostenloser Test für Neukunden",
+      "descr": "Testen Sie unsere Lösung ganz ohne Verpflichtung"
+    }
+  }
+}

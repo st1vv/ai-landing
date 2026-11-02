@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "ScroogeFrog — Remboursement Google Ads"
+  },
+  "hero": {
+    "title": "Marre de payer <br /> Google pour des bots ?",
+    "subtitle": "Faites-vous rembourser par Google !",
+    "text": "Nous suivons le trafic invalide en temps réel et constituons le dossier de preuves exact exigé par le support Google Ads pour créditer votre compte",
+    "demo": "Voir la démo",
+    "feature1": "<span>Données conformes :</span> preuves au format Google",
+    "feature2": "<span>Mise en place rapide :</span> suivi installé en 2 minutes",
+    "feature3": "<span>Sans risque :</span> 14 jours d’essai gratuit"
+  },
+  "calc": {
+    "title": "Combien pouvez-vous récupérer auprès de Google ?",
+    "descr": "Basé sur un taux moyen de 14 % de clics invalides dans le search payant, documenté par l’Université de Baltimore",
+    "label": "Indiquez votre budget Google Ads mensuel approximatif :",
+    "spendTitle": "Dépenses pub mensuelles",
+    "spendValue": "5 800 $",
+    "min": "1 000 $",
+    "max": "50 000 $",
+    "lossTitle": "Coût mensuel estimé du trafic invalide",
+    "lossValue": "812 $",
+    "caption": "Environ 14 % de clics invalides"
+  },
+  "steps": {
+    "title": "4 étapes simples vers <br /> votre remboursement Google Ads",
+    "step1": {
+      "num": "Étape 1",
+      "title": "Connectez et choisissez vos campagnes",
+      "text": "Liez votre compte Google Ads et choisissez les campagnes à auditer",
+      "account": "Compte Google Ads",
+      "campaign1": "Campagne Search",
+      "campaign2": "Campagne Display"
+    },
+    "step2": {
+      "num": "Étape 2",
+      "title": "Collecte des données (1 à 3 semaines)",
+      "text": "Comptez 1 à 3 semaines selon votre trafic <br class=\"refund-step__br\" /> pour accumuler assez de données de clics",
+      "monitoring": "Suivi du trafic",
+      "status": "Collecte en cours..."
+    },
+    "step3": {
+      "num": "Étape 3",
+      "title": "Générez votre rapport de remboursement",
+      "text": "Ouvrez l’onglet Google Ads Refund de votre tableau de bord et exportez votre dossier de réclamation structuré en un clic",
+      "fileType": "Rapport de preuves"
+    },
+    "step4": {
+      "num": "Étape 4",
+      "title": "Envoyez à Google et mettez-nous en copie",
+      "text": "Envoyez les preuves au support Google Ads en mettant notre équipe en copie. Nous suivons l’échange et soutenons votre demande jusqu’à sa résolution",
+      "to": "Support Google Ads",
+      "cc": "Cc : support ScroogeFrog"
+    }
+  },
+  "verified": {
+    "title": "Remboursement <br class=\"refund-verified__br\" /> Google Ads vérifié",
+    "imageAlt": "Lettre du support Google Ads confirmant un crédit de 3 900 USD pour trafic invalide"
+  },
+  "cta": {
+    "title": "Découvrez combien <br /> Google vous doit dès maintenant",
+    "item1": "Une demande de remboursement <br class=\"refund-cta__br\" /> tous les 2 mois",
+    "item2": "Trois rapports prêts <br class=\"refund-cta__br\" /> en 10 minutes",
+    "item3": "Fenêtre d’audit <br class=\"refund-cta__br\" /> de 60 jours"
+  },
+  "files": {
+    "title": "Gérez et suivez <br /> vos dossiers de remboursement",
+    "text": "Tous les fichiers d’audit générés sont archivés dans votre tableau de bord, prêts à être exportés à tout moment, et une copie est envoyée automatiquement à votre adresse e-mail",
+    "imageAlt": "Tableau de tous les rapports dans le tableau de bord ScroogeFrog"
+  },
+  "demo": {
+    "title": "Voyez comment ça marche",
+    "play": "Lire la vidéo"
+  },
+  "support": {
+    "label": "Nos conseillers vous accompagnent tout au long du processus de remboursement",
+    "title": "Un accompagnement à chaque étape",
+    "text": "De la configuration et la collecte des données à la génération du rapport et aux échanges avec le support Google Ads — notre équipe vous aide à chaque étape",
+    "btn": "Contacter Natalia",
+    "photoAlt": "Natalia, responsable commerciale",
+    "name": "Natalia",
+    "position": "Responsable commerciale"
+  },
+  "final": {
+    "imageAlt": "Tableau de bord de la qualité du trafic ScroogeFrog",
+    "title": "Découvrez combien <br /> Google vous doit"
+  }
+}

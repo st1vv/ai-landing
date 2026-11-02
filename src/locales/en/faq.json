@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "ScroogeFrog FAQ"
+  },
+  "nav": {
+    "general": "General",
+    "prohibited": "Prohibited content and practices",
+    "placements": "Prohibited Placements",
+    "practices": "Prohibited Practices",
+    "categories": "Prohibited Categories",
+    "language": "Prohibited Language",
+    "imagery": "Prohibited Imagery"
+  },
+  "topics": {
+    "general": "General information",
+    "publishers": "Requirements for Publishers",
+    "widget": "How to create a widget?",
+    "optimization": "Widgets’ optimization"
+  },
+  "general": {
+    "intro": "ScroogeFrog AdNetwork only works with news websites from Latin America. ScroogeFrog AdNetwork does not work with websites that have bot traffic or use click-generating methods that are of non-human origin. Publishers that try to increase their earnings in such ways will be banned from the ScroogeFrog AdNetwork with no further revenue refunds. There is no limitation on how many websites can be added to a single publisher account. However, it is prohibited to place more advertising than publisher-provided content. Prohibited types of websites: Streaming/Torrent/Websites with low information value. Please review the main reasons why the moderation team may reject a website and what to do in order to pass the moderation process:",
+    "lowRating": {
+      "title": "Low rating",
+      "text": "The minimum traffic requirement to cooperate with ScroogeFrog AdNetwork is 10,000 unique visitors daily (or 300,000+ visitors per month). If you have already reached a sufficient amount, please contact our managers."
+    },
+    "illegal": {
+      "title": "Illegal content download",
+      "text": "ScroogeFrog AdNetwork does not accept websites promoting illegal downloading of files, videos, programs, games, etc; streaming-related websites, torrents, etc. If you have another content website, please add it to your account and we will be glad to begin our cooperation."
+    },
+    "unreachable": {
+      "title": "The website could not be reached",
+      "text": "This means that we cannot see the content because of some error. Please check the connection to the website, fix it, and email our managers."
+    },
+    "fraud": {
+      "title": "Previous fraudulent activity",
+      "text": "Your website was rejected to participate in our monetization program due to previous fraudulent activity, not necessarily on this website but on any of the websites in your account that were blocked by our Quality Assurance Department. Further cooperation with your current account is limited due to the websites you currently have."
+    },
+    "adult": {
+      "title": "Pornographic or erotic content",
+      "text": "Due to our policy, ScroogeFrog AdNetwork ads cannot be placed on web pages that have adult content or advertisements. If you can remove such content from your website or have other websites you would like to monetize with us, do not hesitate to contact us via email."
+    },
+    "redirects": {
+      "title": "Redirects to another domain",
+      "text": "This means that we cannot check the content of your website as it redirects to another web page. We recommend removing the redirect or adding a new website to your current dashboard account."
+    },
+    "lowValue": {
+      "title": "Low information value",
+      "text": "This means your website lacks enough content information to participate in the ScroogeFrog AdNetwork Publishers program. Please make sure that you have at least 10 articles with up-to-date content and 10,000 unique daily visitors on a stable basis before contacting our managers."
+    },
+    "noContent": {
+      "title": "No content",
+      "text": "ScroogeFrog AdNetwork does not accept websites without content. Your website should have at least 10 articles with relevant content and 10,000 unique daily visitors on a stable basis. If you have another content website, add it to your account for moderation."
+    }
+  },
+  "publishers": {
+    "devTitle": "Website Development requirements",
+    "dev1": "Make sure that your website has a stable traffic flow of 5000 unique daily visitors.",
+    "dev2": "Use the secure HTTPS protocol for your website.",
+    "contentTitle": "Content requirements",
+    "content1": "The content should be unique. This means that content should be original and not duplicated anywhere else.",
+    "content2": "There should be no fake news on a website (facts that cannot be checked and have no scientific proof, distorted headlines, potentially unreliable/dubious information).",
+    "content3": "An article must not contain misleading or/and false headline, pictures, and videos.",
+    "content4": "The website should not facilitate disturbing, gruesome or disgusting content (bloody sores, open wounds, necrosis, surgeries in process, dead people, animals or corpses, crime scene or accident photos, mutilation, execution videos/pictures, innards, sexual assaults).",
+    "content5": "There should be no illegal content on a website (e.g.: file-storages, websites, software, and browser toolbars, which allow improperly downloading, copying, or playing (streaming) audio guides, e-books, anime, games, movies, MP3 ringtones, music, software, TV shows, works by independent artists and performers, recording studios and other content creators.",
+    "content6": "There should be no adult, sexually provocative content and/or adult categories' names on the website."
+  },
+  "soon": "This page will be filled soon."
+}

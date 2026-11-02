@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "ScroogeFrog FAQ"
+  },
+  "nav": {
+    "general": "Allgemein",
+    "prohibited": "Verbotene Inhalte und Praktiken",
+    "placements": "Verbotene Platzierungen",
+    "practices": "Verbotene Praktiken",
+    "categories": "Verbotene Kategorien",
+    "language": "Verbotene Sprache",
+    "imagery": "Verbotene Bilder"
+  },
+  "topics": {
+    "general": "Allgemeine Informationen",
+    "publishers": "Anforderungen an Publisher",
+    "widget": "Wie erstelle ich ein Widget?",
+    "optimization": "Widget-Optimierung"
+  },
+  "general": {
+    "intro": "ScroogeFrog AdNetwork arbeitet ausschließlich mit Nachrichten-Websites aus Lateinamerika. ScroogeFrog AdNetwork arbeitet nicht mit Websites, die Bot-Traffic haben oder Klicks nicht menschlichen Ursprungs erzeugen. Publisher, die versuchen, ihre Einnahmen auf diese Weise zu steigern, werden ohne weitere Auszahlung aus dem ScroogeFrog AdNetwork ausgeschlossen. Die Anzahl der Websites pro Publisher-Konto ist nicht begrenzt. Es ist jedoch verboten, mehr Werbung als eigene Inhalte zu platzieren. Verbotene Website-Typen: Streaming, Torrents, Websites mit geringem Informationswert. Bitte lesen Sie die häufigsten Gründe, aus denen unser Moderationsteam eine Website ablehnen kann, und was Sie tun können, um die Moderation zu bestehen:",
+    "lowRating": {
+      "title": "Zu wenig Traffic",
+      "text": "Für eine Zusammenarbeit mit ScroogeFrog AdNetwork sind mindestens 10.000 Unique Visitors pro Tag (bzw. über 300.000 Besucher pro Monat) erforderlich. Wenn Sie diesen Wert bereits erreicht haben, wenden Sie sich bitte an unsere Manager."
+    },
+    "illegal": {
+      "title": "Illegale Downloads",
+      "text": "ScroogeFrog AdNetwork akzeptiert keine Websites, die illegale Downloads von Dateien, Videos, Programmen, Spielen usw. bewerben, sowie keine Streaming- und Torrent-Websites. Wenn Sie eine andere Website mit eigenen Inhalten haben, fügen Sie diese Ihrem Konto hinzu – wir freuen uns auf die Zusammenarbeit."
+    },
+    "unreachable": {
+      "title": "Die Website ist nicht erreichbar",
+      "text": "Das bedeutet, dass wir die Inhalte aufgrund eines Fehlers nicht sehen können. Bitte prüfen Sie die Verbindung zur Website, beheben Sie den Fehler und schreiben Sie unseren Managern eine E-Mail."
+    },
+    "fraud": {
+      "title": "Frühere betrügerische Aktivitäten",
+      "text": "Ihre Website wurde aufgrund früherer betrügerischer Aktivitäten von unserem Monetarisierungsprogramm ausgeschlossen – nicht unbedingt auf dieser Website, sondern auf einer der Websites in Ihrem Konto, die von unserer Qualitätssicherung gesperrt wurden. Eine weitere Zusammenarbeit über Ihr aktuelles Konto ist aufgrund dieser Websites eingeschränkt."
+    },
+    "adult": {
+      "title": "Pornografische oder erotische Inhalte",
+      "text": "Gemäß unseren Richtlinien dürfen Anzeigen von ScroogeFrog AdNetwork nicht auf Seiten mit Inhalten oder Werbung für Erwachsene platziert werden. Wenn Sie solche Inhalte von Ihrer Website entfernen können oder andere Websites monetarisieren möchten, kontaktieren Sie uns gerne per E-Mail."
+    },
+    "redirects": {
+      "title": "Weiterleitung auf eine andere Domain",
+      "text": "Das bedeutet, dass wir die Inhalte Ihrer Website nicht prüfen können, da sie auf eine andere Seite weiterleitet. Wir empfehlen, die Weiterleitung zu entfernen oder eine neue Website in Ihrem Dashboard-Konto hinzuzufügen."
+    },
+    "lowValue": {
+      "title": "Geringer Informationswert",
+      "text": "Das bedeutet, dass Ihre Website nicht genügend Inhalte für die Teilnahme am Publisher-Programm von ScroogeFrog AdNetwork bietet. Bitte stellen Sie sicher, dass Sie mindestens 10 Artikel mit aktuellen Inhalten und dauerhaft 10.000 Unique Visitors pro Tag haben, bevor Sie sich an unsere Manager wenden."
+    },
+    "noContent": {
+      "title": "Keine Inhalte",
+      "text": "ScroogeFrog AdNetwork akzeptiert keine Websites ohne Inhalte. Ihre Website sollte mindestens 10 Artikel mit relevanten Inhalten und dauerhaft 10.000 Unique Visitors pro Tag haben. Wenn Sie eine andere Website mit Inhalten haben, fügen Sie sie Ihrem Konto zur Moderation hinzu."
+    }
+  },
+  "publishers": {
+    "devTitle": "Technische Anforderungen an die Website",
+    "dev1": "Stellen Sie sicher, dass Ihre Website einen stabilen Traffic von 5.000 Unique Visitors pro Tag hat.",
+    "dev2": "Verwenden Sie für Ihre Website das sichere HTTPS-Protokoll.",
+    "contentTitle": "Anforderungen an die Inhalte",
+    "content1": "Die Inhalte müssen einzigartig sein. Das heißt, sie müssen original sein und dürfen nirgendwo anders dupliziert werden.",
+    "content2": "Auf der Website dürfen keine Fake News stehen (nicht überprüfbare Fakten ohne wissenschaftlichen Beleg, verzerrte Überschriften, potenziell unzuverlässige oder zweifelhafte Informationen).",
+    "content3": "Ein Artikel darf keine irreführenden und/oder falschen Überschriften, Bilder oder Videos enthalten.",
+    "content4": "Die Website darf keine verstörenden, grausamen oder abstoßenden Inhalte verbreiten (blutige Geschwüre, offene Wunden, Nekrosen, laufende Operationen, Tote, tote Tiere oder Leichen, Fotos von Tatorten oder Unfällen, Verstümmelungen, Hinrichtungsvideos/-bilder, Eingeweide, sexuelle Übergriffe).",
+    "content5": "Auf der Website dürfen keine illegalen Inhalte stehen (z. B. Filehoster, Websites, Software und Browser-Toolbars, die das unrechtmäßige Herunterladen, Kopieren oder Abspielen (Streaming) von Audioguides, E-Books, Anime, Spielen, Filmen, MP3-Klingeltönen, Musik, Software, TV-Serien sowie Werken unabhängiger Künstler, Tonstudios und anderer Urheber ermöglichen).",
+    "content6": "Auf der Website dürfen keine Inhalte für Erwachsene, keine sexuell aufreizenden Inhalte und/oder Kategorienamen für Erwachsene vorkommen."
+  },
+  "soon": "Diese Seite wird in Kürze ergänzt."
+}

@@ -2,19 +2,19 @@
   <div class="header__top top-header" data-lp>
     <div class="top-header__container">
       <a class="top-header__descr" href="#offer"
-        >USE YOUR AD BUDGET MORE WISELY</a
+        >{{t:common.header.topline}}</a
       >
     </div>
   </div>
   <div class="header__bottom bottom-header" data-lp>
     <div class="bottom-header__container">
       <div class="bottom-header__wrapper" data-spollers>
-        <a class="bottom-header__logo" href="/">
+        <a class="bottom-header__logo" href="{{home}}">
           <img
             src="@img/logo.svg"
             width="192"
             height="43"
-            alt="ScroogeFrog AI Antifraud logotype"
+            alt="{{t:common.logoAlt}}"
           />
         </a>
         <!-- <div class="producthunt__wrap">
@@ -34,7 +34,7 @@
           class="bottom-header__icon icon-menu"
           data-spoller="992,max"
           type="button"
-          aria-label="Open menu"
+          aria-label="{{t:common.header.openMenu}}"
         >
           <span></span>
         </button>
@@ -55,30 +55,32 @@
                 /></a>
               </li> -->
               <li class="menu__item">
-                <a class="menu__link" href="plans.html#plans"
-                  >Subscription plans</a
+                <a class="menu__link{{active:plans.html}}" href="{{url:plans.html#plans}}"
+                  >{{t:common.header.menu.plans}}</a
                 >
               </li>
               <li class="menu__item">
-                <a class="menu__link" href="google-ads-refund.html">Google Ads Refund</a>
+                <a class="menu__link{{active:google-ads-refund.html}}" href="{{url:google-ads-refund.html}}">{{t:common.header.menu.refund}}</a>
               </li>
               <li class="menu__item">
-                <a class="menu__link" href="proc.html">Dataset processor</a>
+                <a class="menu__link{{active:proc.html}}" href="{{url:proc.html}}">{{t:common.header.menu.proc}}</a>
               </li>
               <li class="menu__item">
-                <a class="menu__link" href="faq.html">FAQ</a>
+                <a class="menu__link{{active:faq.html}}" href="{{url:faq.html}}">{{t:common.header.menu.faq}}</a>
               </li>
               <!-- <li class="menu__item">
-                <a class="menu__link" href="#offer">Contact us</a>
+                <a class="menu__link" href="/#offer">Contact us</a>
               </li> -->
             </ul>
+
+            {{langSwitcher}}
 
             <a
               class="btn-green menu__login btn_login_link"
               href="https://dashboard.scroogefrog.ai/signup"
               target="_blank"
             >
-              <span class="menu__login_sign-up">Sign Up / Sign In</span>
+              <span class="menu__login_sign-up">{{t:common.header.login}}</span>
             </a>
           </nav>
         </div>

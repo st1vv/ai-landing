@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "ScroogeFrog Google Ads 返金"
+  },
+  "hero": {
+    "title": "ボットのクリック代を、<br /> まだ Google に払いますか？",
+    "subtitle": "Google に払い戻させましょう！",
+    "text": "無効なトラフィックをリアルタイムで追跡し、Google Ads サポートがアカウントへの返金に求める証拠ファイルをそのまま作成します",
+    "demo": "デモを見る",
+    "feature1": "<span>準拠したデータ：</span>Google にそのまま提出できる証拠ファイル",
+    "feature2": "<span>すぐに導入：</span>トラッキングの設置は2分",
+    "feature3": "<span>リスクなし：</span>14日間の無料トライアル"
+  },
+  "calc": {
+    "title": "Google からいくら取り戻せるでしょうか？",
+    "descr": "University of Baltimore が報告した、検索広告における無効クリック率の平均 14% に基づいて算出しています",
+    "label": "毎月の Google Ads 予算の目安を入力してください：",
+    "spendTitle": "月間広告費",
+    "spendValue": "$5,800",
+    "min": "$1,000",
+    "max": "$50,000",
+    "lossTitle": "無効トラフィックによる月間損失（推定）",
+    "lossValue": "$812",
+    "caption": "推定無効クリック率 14%"
+  },
+  "steps": {
+    "title": "4つの簡単なステップで <br /> Google Ads の返金へ",
+    "step1": {
+      "num": "ステップ 1",
+      "title": "接続してキャンペーンを選択",
+      "text": "Google Ads アカウントを連携し、監査したいキャンペーンを選択します",
+      "account": "Google Ads アカウント",
+      "campaign1": "検索キャンペーン",
+      "campaign2": "ディスプレイキャンペーン"
+    },
+    "step2": {
+      "num": "ステップ 2",
+      "title": "トラフィックデータを収集（1〜3週間）",
+      "text": "トラフィック量に応じて、十分なクリックデータが <br class=\"refund-step__br\" /> 蓄積されるまで1〜3週間お待ちください",
+      "monitoring": "トラフィック監視",
+      "status": "データを収集中..."
+    },
+    "step3": {
+      "num": "ステップ 3",
+      "title": "返金レポートを作成",
+      "text": "ダッシュボードの Google Ads Refund タブを開き、構造化された申請ファイルをワンクリックでエクスポートします",
+      "fileType": "証拠レポート"
+    },
+    "step4": {
+      "num": "ステップ 4",
+      "title": "Google に送信し、当社を CC に追加",
+      "text": "証拠を Google Ads サポートに送信し、当社チームを CC に入れてください。解決まで当社もスレッドに加わり、申請をサポートします",
+      "to": "Google Ads サポート",
+      "cc": "CC：ScroogeFrog サポート"
+    }
+  },
+  "verified": {
+    "title": "実際の <br class=\"refund-verified__br\" /> Google Ads 返金事例",
+    "imageAlt": "無効なトラフィックに対する $3,900 USD のクレジットを確認する Google Ads サポートからのメール"
+  },
+  "cta": {
+    "title": "Google から返金される金額を <br /> 今すぐ確認しましょう",
+    "item1": "2か月ごとに <br class=\"refund-cta__br\" /> 1回の返金申請",
+    "item2": "3つのレポートが <br class=\"refund-cta__br\" /> 10分で完成",
+    "item3": "60日間の <br class=\"refund-cta__br\" /> 監査期間"
+  },
+  "files": {
+    "title": "返金ファイルを <br /> まとめて管理・追跡",
+    "text": "作成された監査ファイルはすべてダッシュボードに保存され、すぐにエクスポートできます。登録メールアドレスにも自動でコピーが送信されます",
+    "imageAlt": "ScroogeFrog ダッシュボードのレポート一覧"
+  },
+  "demo": {
+    "title": "仕組みを見る",
+    "play": "動画を再生"
+  },
+  "support": {
+    "label": "返金手続きの最初から最後まで、担当者がサポートします",
+    "title": "すべてのステップをサポート",
+    "text": "導入やデータ収集から、返金レポートの作成、Google Ads サポートとのやり取りまで — 当社チームがすべての段階でお手伝いします",
+    "btn": "ナタリアに問い合わせる",
+    "photoAlt": "ナタリア（セールスマネージャー）",
+    "name": "ナタリア",
+    "position": "セールスマネージャー"
+  },
+  "final": {
+    "imageAlt": "ScroogeFrog のトラフィック品質ダッシュボード",
+    "title": "Google から返金される金額を <br /> 確認しましょう"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "title": "ScroogeFrog – Datensatz-Analyse"
+  },
+  "hero": {
+    "title": "Individuelle Datensatz-Analyse – <br /> KI-gestützter Schutz vor Werbebetrug, zugeschnitten auf Ihre Daten",
+    "cap": "Wir arbeiten ergebnisorientiert. Erst das Ergebnis – <br /> dann die Zahlung",
+    "descr": "Laden Sie Ihren Datensatz hoch (ab 1 Mio. Zeilen) <span>– den Rest übernehmen wir</span>. Unsere Experten trainieren ein eigenes KI-Modell auf Ihren Daten, um Muster gefälschter Besucher in Ihrer Situation aufzudecken",
+    "col1": "Arbeitet mit Rohdaten: Impressionen, Klicks, Conversions",
+    "col2": "Ein KI-Modell, das speziell für Sie erstellt wird",
+    "col3": "Für Agenturen, Werbenetzwerke und Performance-Marketer",
+    "col4": "Keine Vorabkosten: Zahlung erst nach Ergebnis"
+  },
+  "why": {
+    "title": "Warum unsere Datensatz-Analyse?",
+    "label": "Wir raten nicht – wir arbeiten mit Ihren echten Traffic-Daten und schaffen echten Mehrwert für Ihr Geschäft",
+    "item1": {
+      "cap": "Individuelles KI-Modell",
+      "descr": "Auf Ihren Daten aufgebaut und trainiert – nicht von der Stange"
+    },
+    "item2": {
+      "cap": "Kostenlose Pilotphase",
+      "descr": "Prüfen Sie den Nutzen kostenlos, bevor Sie weitermachen"
+    },
+    "item3": {
+      "cap": "Garantierte Vertraulichkeit",
+      "descr": "NDA von Anfang an – Ihre Daten bleiben geschützt"
+    },
+    "item4": {
+      "cap": "Transparent und ohne Risiko",
+      "descr": "Kein Ergebnis? Keine Zahlung. Kein Kleingedrucktes"
+    },
+    "item5": {
+      "cap": "Expertenberatung und Support",
+      "descr": "Beratung zu Marketing und Technik"
+    }
+  },
+  "work": {
+    "title": "So arbeiten wir: einfach, transparent, effizient",
+    "step1": {
+      "cap": "Erstberatung",
+      "descr": "Von Anfang an streng vertraulich"
+    },
+    "step2": {
+      "cap": "Übergabe des Datensatzes",
+      "descr": "Sie stellen strukturierte Daten zur Analyse bereit (Impressionen, Klicks oder Conversions mit möglichst vielen Parametern)"
+    },
+    "step3": {
+      "cap": "Machbarkeitsprüfung",
+      "descr": "Wir prüfen die Daten und bestätigen, ob wir sie bearbeiten können"
+    },
+    "step4": {
+      "cap": "Spalten markieren und zuordnen",
+      "descr": "Wir bringen Ihre Daten in das Format unserer Modelle"
+    },
+    "step5": {
+      "cap": "Modelltraining",
+      "descr": "Unser Team erstellt und trainiert Ihr individuelles KI-Modell"
+    },
+    "step6": {
+      "cap": "Übergabe der Ergebnisse",
+      "descr": "Sie erhalten einen Report zu allen übermittelten Daten, gruppiert nach Spaltenwerten, mit dem Betrugsanteil für jeden Wert"
+    },
+    "step7": {
+      "cap": "Freigabe durch den Kunden",
+      "descr": "Sie prüfen das Ergebnis und geben es frei"
+    },
+    "step8": {
+      "cap": "Preis und Volumen vereinbaren",
+      "descr": "Erst wenn Sie mit dem Pilotprojekt zufrieden sind"
+    },
+    "step9": {
+      "cap": "Integration",
+      "descr": "Wir richten die finale Datenübergabe und den Support ein"
+    },
+    "step10": {
+      "cap": "Start der langfristigen Zusammenarbeit",
+      "descr": "Skalierbar, wiederholbar, leistungsorientiert"
+    },
+    "stepLabel": "Schritt"
+  }
+}

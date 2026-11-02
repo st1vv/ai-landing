@@ -34,6 +34,9 @@ $mobileSmall: em(479.98); // Телефоны S
 // Обнуление и общие параметры
 @import "base/null";
 
+// Шрифт для украинского (японский — отдельным файлом fonts-ja.scss)
+@import "fonts/lang-fonts";
+
 body {
 	// Скролл заблокирован
 	background: #101010;

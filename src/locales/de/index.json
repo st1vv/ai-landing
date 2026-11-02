@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "ScroogeFrog AI Antifraud"
+  },
+  "hero": {
+    "slide1": {
+      "title": "ScroogeFrog AI – die Plattform, die Ihnen hilft, <span>Ihr Werbebudget zu schützen</span>",
+      "descr": "Traffic-Audit, Google-Ads-Audit und KI-gestützte Empfehlungen – <span>alles an einem Ort, leicht verständlich und mit der echten Qualität des Traffics, für den Sie bezahlen</span>"
+    },
+    "slide2": {
+      "title": "Sie verlieren Geld? Wir zeigen Ihnen schnell, wohin es fließt – <span>und wie Sie das stoppen</span>",
+      "problem1": "Ihr Budget schmilzt, <br /> aber <span>Leads bleiben aus</span>",
+      "problem2": "Die Reports sind kompliziert – <span>und niemand liest sie wirklich</span>",
+      "problem3": "Bots und Fake-Klicks <br /> <span>fressen Ihr Monatsbudget auf</span>",
+      "problem4": "Und Sie sind nicht einmal sicher, <br /> <span>ob Ihre Agentur ehrlich ist</span>"
+    },
+    "slide3": {
+      "title": "Die Lösung: Transparenz und Automatisierung – <span>individuell auf Sie zugeschnitten</span>",
+      "solution1": "Automatisches Traffic-Audit – <br /> <span>wir erkennen Bots und Betrug</span>",
+      "solution2": "Google-Ads-Audit – <br /> <span>sehen Sie, welche Kampagnen Ihr Budget auffressen</span>",
+      "solution3": "Individuelle Lösung für Ihren Traffic – <span>klare Schritte, was Sie abschalten oder optimieren sollten</span>"
+    }
+  },
+  "interface": {
+    "title": "Eine Oberfläche, <span>die jeder versteht</span>",
+    "descr": "Ein einfaches, intuitives Dashboard:<span> Tracking-Codes einbinden und einen klaren, kommentierten Report erhalten. Sie behalten Ihr Budget im Griff</span>",
+    "item1": "8 % des Traffics <br /> als Bots erkannt",
+    "item2": "KI-Empfehlung: keyword_4 und keyword_7 pausieren",
+    "item3": "campaign_5 – <br /> ungewöhnliche Aktivität erkannt"
+  },
+  "solutions": {
+    "stepLabel": "Schritt",
+    "title": "Komplexe Daten, einfache Lösungen",
+    "descr": "<span>ScroogeFrog macht aus Werbe-Reports klare Schritte:</span> wo das Problem liegt, was zu beheben ist und wie das Ihr Budget schützt",
+    "step1": {
+      "title": "Anlegen",
+      "descr": "Registrieren Sie sich, richten Sie Ihr Konto ein und fügen Sie Ihre Daten hinzu"
+    },
+    "step2": {
+      "title": "Einbinden",
+      "descr": "Platzieren Sie die Antifraud-Tracking-Codes auf Ihrer Website"
+    },
+    "step3": {
+      "title": "Optimieren",
+      "descr": "Die KI erkennt Betrug, zeigt, was zu beheben ist, und hilft Ihnen, Ihre Kampagnen zu optimieren"
+    }
+  },
+  "libs": {
+    "title": "Bibliotheken, mit denen wir unsere Modelle trainieren:"
+  },
+  "models": {
+    "title": "Welche ML-Modelle nutzen wir?",
+    "lstm": "Long Short-Term Memory Network (LSTM)",
+    "boosting": "Gradient Boosting"
+  }
+}

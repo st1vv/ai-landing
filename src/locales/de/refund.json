@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "ScroogeFrog – Google Ads Refund"
+  },
+  "hero": {
+    "title": "Genug bezahlt <br /> für Bot-Traffic?",
+    "subtitle": "Holen Sie sich Ihr Geld zurück!",
+    "text": "Wir erfassen ungültigen Traffic in Echtzeit und erstellen genau die Nachweise, die der Google-Ads-Support für eine Gutschrift auf Ihr Konto verlangt",
+    "demo": "Demo ansehen",
+    "feature1": "<span>Konforme Daten:</span> Nachweise im Google-Format",
+    "feature2": "<span>Schneller Start:</span> Tracking in 2 Minuten",
+    "feature3": "<span>Ohne Risiko:</span> 14 Tage kostenlos testen"
+  },
+  "calc": {
+    "title": "Wie viel können Sie von Google zurückholen?",
+    "descr": "Basierend auf dem durchschnittlichen Anteil ungültiger Klicks von 14 % in der bezahlten Suche laut University of Baltimore",
+    "label": "Ihr monatliches Google-Ads-Budget (ca.):",
+    "spendTitle": "Werbeausgaben pro Monat",
+    "spendValue": "5.800 $",
+    "min": "1.000 $",
+    "max": "50.000 $",
+    "lossTitle": "Geschätzte Kosten für ungültigen Traffic pro Monat",
+    "lossValue": "812 $",
+    "caption": "Ca. 14 % ungültige Klicks"
+  },
+  "steps": {
+    "title": "In 4 einfachen Schritten <br /> zum Google Ads Refund",
+    "step1": {
+      "num": "Schritt 1",
+      "title": "Verbinden und Kampagnen wählen",
+      "text": "Verknüpfen Sie Ihr Google-Ads-Konto und wählen Sie die Kampagnen aus, die Sie prüfen möchten",
+      "account": "Google-Ads-Konto",
+      "campaign1": "Suchkampagne",
+      "campaign2": "Displaykampagne"
+    },
+    "step2": {
+      "num": "Schritt 2",
+      "title": "Traffic-Daten sammeln (1–3 Wochen)",
+      "text": "Das System braucht 1 bis 3 Wochen, <br class=\"refund-step__br\" /> um je nach Traffic genug Klickdaten zu sammeln",
+      "monitoring": "Traffic-Monitoring",
+      "status": "Daten werden gesammelt..."
+    },
+    "step3": {
+      "num": "Schritt 3",
+      "title": "Refund-Report erstellen",
+      "text": "Öffnen Sie den Tab Google Ads Refund in Ihrem Dashboard und exportieren Sie die strukturierte Reklamationsdatei mit einem Klick",
+      "fileType": "Nachweis-Report"
+    },
+    "step4": {
+      "num": "Schritt 4",
+      "title": "An Google senden und uns in CC setzen",
+      "text": "Senden Sie die Nachweise an den Google-Ads-Support und setzen Sie unser Team in CC. Wir begleiten Ihre Anfrage bis zur Klärung",
+      "to": "Google-Ads-Support",
+      "cc": "CC: ScroogeFrog Support"
+    }
+  },
+  "verified": {
+    "title": "Bestätigter <br class=\"refund-verified__br\" /> Google Ads Refund",
+    "imageAlt": "Schreiben des Google-Ads-Supports, das eine Gutschrift von 3.900 USD für ungültigen Traffic bestätigt"
+  },
+  "cta": {
+    "title": "Finden Sie jetzt heraus, <br /> wie viel Google Ihnen schuldet",
+    "item1": "Ein Refund-Antrag <br class=\"refund-cta__br\" /> alle 2 Monate",
+    "item2": "Drei Reports <br class=\"refund-cta__br\" /> in 10 Minuten fertig",
+    "item3": "Volle 60 Tage <br class=\"refund-cta__br\" /> Prüfzeitraum"
+  },
+  "files": {
+    "title": "Refund-Dateien verwalten <br /> und verfolgen",
+    "text": "Alle erstellten Audit-Dateien werden in Ihrem Dashboard archiviert und sind sofort exportierbar – automatische Kopien gehen direkt an Ihre registrierte E-Mail-Adresse",
+    "imageAlt": "Tabelle aller Reports im ScroogeFrog-Dashboard"
+  },
+  "demo": {
+    "title": "So funktioniert es",
+    "play": "Video abspielen"
+  },
+  "support": {
+    "label": "Unsere Manager begleiten Sie durch den gesamten Refund-Prozess",
+    "title": "Support bei jedem Schritt",
+    "text": "Von der Einrichtung und Datenerfassung bis zur Erstellung des Refund-Reports und der Kommunikation mit dem Google-Ads-Support – unser Team unterstützt Sie in jeder Phase",
+    "btn": "Natalia kontaktieren",
+    "photoAlt": "Natalia, Sales Managerin",
+    "name": "Natalia",
+    "position": "Sales Managerin"
+  },
+  "final": {
+    "imageAlt": "Dashboard zur Traffic-Qualität von ScroogeFrog",
+    "title": "Finden Sie heraus, <br /> wie viel Google Ihnen schuldet"
+  }
+}

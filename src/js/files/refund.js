@@ -110,8 +110,15 @@ if (document.querySelector("[data-refund-calc]")) {
   const resultCard = calc.querySelector("[data-refund-calc-rate]");
   const rate = parseFloat(resultCard.dataset.refundCalcRate) || 0.14;
 
-  const formatUSD = (value) =>
-    "$" + Math.round(value).toLocaleString("en-US");
+  // Формат суммы по языку страницы: en — "$5,800", uk — "5 800 $"
+  const usdFormat = new Intl.NumberFormat(document.documentElement.lang || "en", {
+    style: "currency",
+    currency: "USD",
+    currencyDisplay: "narrowSymbol",
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 0,
+  });
+  const formatUSD = (value) => usdFormat.format(Math.round(value));
 
   const setSpend = createCounter(spendEl, formatUSD);
   const setLoss = createCounter(lossEl, formatUSD);

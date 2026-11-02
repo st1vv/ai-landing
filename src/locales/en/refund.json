@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "title": "ScroogeFrog Google Ads Refund"
+  },
+  "hero": {
+    "title": "Tired of paying <br /> Google for bot traffic?",
+    "subtitle": "Make Google pay it back!",
+    "text": "We track invalid traffic in real time and build the exact evidence file Google Ads Support requires to credit your account",
+    "demo": "Watch demo",
+    "feature1": "<span>Compliant data:</span> Google-ready evidence files",
+    "feature2": "<span>Fast setup:</span> Install tracking in 2 minutes",
+    "feature3": "<span>Risk-free:</span> 14-day free trial"
+  },
+  "calc": {
+    "title": "How much could you return from Google?",
+    "descr": "Based on average 14% invalid click rates in paid search documented by the University of Baltimore",
+    "label": "Enter your approximate monthly Google Ads budget:",
+    "spendTitle": "Monthly ad spend",
+    "spendValue": "$5,800",
+    "min": "$1,000",
+    "max": "$50,000",
+    "lossTitle": "Estimated monthly invalid traffic cost",
+    "lossValue": "$812",
+    "caption": "14% estimated invalid clicks"
+  },
+  "steps": {
+    "title": "4 easy steps to your <br /> Google Ads refund",
+    "step1": {
+      "num": "Step 1",
+      "title": "Connect &amp; Select Campaigns",
+      "text": "Link your Google Ads account and choose the exact campaigns you want to audit",
+      "account": "Google Ads Account",
+      "campaign1": "Search Campaign",
+      "campaign2": "Display Campaign"
+    },
+    "step2": {
+      "num": "Step 2",
+      "title": "Collect Traffic Data (1–3 Weeks)",
+      "text": "Allow the system 1 to 3 weeks to accumulate sufficient <br class=\"refund-step__br\" /> click data based on your traffic volume",
+      "monitoring": "Traffic monitoring",
+      "status": "Collecting data..."
+    },
+    "step3": {
+      "num": "Step 3",
+      "title": "Generate Your Refund Report",
+      "text": "Open the Google Ads Refund tab in your dashboard and export your structured dispute file in one click",
+      "fileType": "Evidence report"
+    },
+    "step4": {
+      "num": "Step 4",
+      "title": "Send to Google &amp; Add Us as Co-Recipient",
+      "text": "Send the evidence to Google Ads Support and copy our team on the request. We stay on the thread to support your claim until resolution",
+      "to": "Google Ads Support",
+      "cc": "CC: ScroogeFrog Support"
+    }
+  },
+  "verified": {
+    "title": "Verified <br class=\"refund-verified__br\" /> Google Ads Refund",
+    "imageAlt": "Google Ads Support letter confirming a $3,900 USD credit for invalid traffic"
+  },
+  "cta": {
+    "title": "Find Out How Much <br /> Google Owes You Right Now",
+    "item1": "One refund request <br class=\"refund-cta__br\" /> every 2 months",
+    "item2": "Three reports <br class=\"refund-cta__br\" /> ready in 10 minutes",
+    "item3": "Full 60-day <br class=\"refund-cta__br\" /> audit window"
+  },
+  "files": {
+    "title": "Manage &amp; track <br /> your refund files",
+    "text": "All generated audit files are archived in your dashboard and ready for instant export, with automated copies routed directly to your registered email",
+    "imageAlt": "All reports table in the ScroogeFrog dashboard"
+  },
+  "demo": {
+    "title": "See how it works",
+    "play": "Play video"
+  },
+  "support": {
+    "label": "Our managers stay with you throughout the whole refund process",
+    "title": "Support at every step",
+    "text": "From setup and data collection to refund report generation and communication with Google Ads Support — our team helps you at every stage",
+    "btn": "Contact Natalia",
+    "photoAlt": "Natalia, Sales Manager",
+    "name": "Natalia",
+    "position": "Sales Manager"
+  },
+  "final": {
+    "imageAlt": "ScroogeFrog traffic quality dashboard",
+    "title": "Find Out How Much <br /> Google Owes You"
+  }
+}

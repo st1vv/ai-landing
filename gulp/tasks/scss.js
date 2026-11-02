@@ -20,6 +20,8 @@ export const scss = () => {
 			outputStyle: 'expanded'
 		}))
 		.pipe(app.plugins.replace(/@img\//g, '../img/'))
+		// Пути к шрифтам из пакетов @fontsource-variable
+		.pipe(app.plugins.replace(/url\(\.\/files\//g, 'url(../fonts/'))
 		.pipe(
 			app.plugins.if(
 				app.isBuild,

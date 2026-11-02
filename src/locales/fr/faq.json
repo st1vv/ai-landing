@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "ScroogeFrog FAQ"
+  },
+  "nav": {
+    "general": "Général",
+    "prohibited": "Contenus et pratiques interdits",
+    "placements": "Emplacements interdits",
+    "practices": "Pratiques interdites",
+    "categories": "Catégories interdites",
+    "language": "Langage interdit",
+    "imagery": "Images interdites"
+  },
+  "topics": {
+    "general": "Informations générales",
+    "publishers": "Exigences pour les éditeurs",
+    "widget": "Comment créer un widget ?",
+    "optimization": "Optimisation des widgets"
+  },
+  "general": {
+    "intro": "ScroogeFrog AdNetwork travaille uniquement avec des sites d’actualités d’Amérique latine. ScroogeFrog AdNetwork ne travaille pas avec des sites recevant du trafic de bots ou utilisant des méthodes de génération de clics d’origine non humaine. Les éditeurs qui tentent d’augmenter leurs revenus de cette manière seront bannis de ScroogeFrog AdNetwork, sans remboursement des revenus. Le nombre de sites pouvant être ajoutés à un même compte éditeur n’est pas limité. Il est toutefois interdit de placer plus de publicité que de contenu fourni par l’éditeur. Types de sites interdits : streaming, torrents, sites à faible valeur informative. Voici les principales raisons pour lesquelles l’équipe de modération peut refuser un site, et ce qu’il faut faire pour passer la modération :",
+    "lowRating": {
+      "title": "Audience insuffisante",
+      "text": "Le trafic minimum requis pour travailler avec ScroogeFrog AdNetwork est de 10 000 visiteurs uniques par jour (ou plus de 300 000 visiteurs par mois). Si vous avez déjà atteint ce volume, contactez nos responsables."
+    },
+    "illegal": {
+      "title": "Téléchargement de contenu illégal",
+      "text": "ScroogeFrog AdNetwork n’accepte pas les sites qui promeuvent le téléchargement illégal de fichiers, vidéos, logiciels, jeux, etc., ni les sites de streaming, de torrents, etc. Si vous avez un autre site de contenu, ajoutez-le à votre compte et nous serons ravis de commencer notre collaboration."
+    },
+    "unreachable": {
+      "title": "Le site est inaccessible",
+      "text": "Cela signifie qu’une erreur nous empêche de voir le contenu. Vérifiez la connexion au site, corrigez le problème et écrivez à nos responsables."
+    },
+    "fraud": {
+      "title": "Activité frauduleuse antérieure",
+      "text": "Votre site a été refusé dans notre programme de monétisation en raison d’une activité frauduleuse antérieure, pas forcément sur ce site, mais sur l’un des sites de votre compte bloqués par notre service Qualité. La poursuite de la collaboration avec votre compte actuel est limitée en raison des sites qu’il contient."
+    },
+    "adult": {
+      "title": "Contenu pornographique ou érotique",
+      "text": "Conformément à notre politique, les annonces ScroogeFrog AdNetwork ne peuvent pas être placées sur des pages contenant du contenu ou des publicités pour adultes. Si vous pouvez retirer ce contenu de votre site ou si vous avez d’autres sites à monétiser avec nous, n’hésitez pas à nous écrire."
+    },
+    "redirects": {
+      "title": "Redirection vers un autre domaine",
+      "text": "Cela signifie que nous ne pouvons pas vérifier le contenu de votre site, car il redirige vers une autre page. Nous vous recommandons de supprimer la redirection ou d’ajouter un nouveau site à votre compte."
+    },
+    "lowValue": {
+      "title": "Faible valeur informative",
+      "text": "Cela signifie que votre site ne contient pas assez de contenu pour participer au programme éditeurs de ScroogeFrog AdNetwork. Assurez-vous d’avoir au moins 10 articles à jour et 10 000 visiteurs uniques par jour de façon stable avant de contacter nos responsables."
+    },
+    "noContent": {
+      "title": "Absence de contenu",
+      "text": "ScroogeFrog AdNetwork n’accepte pas les sites sans contenu. Votre site doit compter au moins 10 articles pertinents et 10 000 visiteurs uniques par jour de façon stable. Si vous avez un autre site de contenu, ajoutez-le à votre compte pour modération."
+    }
+  },
+  "publishers": {
+    "devTitle": "Exigences techniques du site",
+    "dev1": "Assurez-vous que votre site reçoit un flux stable de 5000 visiteurs uniques par jour.",
+    "dev2": "Utilisez le protocole sécurisé HTTPS pour votre site.",
+    "contentTitle": "Exigences de contenu",
+    "content1": "Le contenu doit être unique, c’est-à-dire original et non dupliqué ailleurs.",
+    "content2": "Le site ne doit pas contenir de fausses informations (faits invérifiables et sans preuve scientifique, titres déformés, informations potentiellement peu fiables ou douteuses).",
+    "content3": "Un article ne doit pas contenir de titre, d’images ou de vidéos trompeurs ou faux.",
+    "content4": "Le site ne doit pas diffuser de contenu choquant, macabre ou répugnant (plaies sanglantes, blessures ouvertes, nécrose, opérations chirurgicales, personnes ou animaux morts, cadavres, photos de scènes de crime ou d’accidents, mutilations, vidéos ou images d’exécutions, viscères, agressions sexuelles).",
+    "content5": "Le site ne doit pas contenir de contenu illégal (par ex. : services de stockage de fichiers, sites, logiciels et barres d’outils de navigateur permettant de télécharger, copier ou lire (streamer) illégalement des audioguides, livres numériques, animes, jeux, films, sonneries MP3, musique, logiciels, séries TV, œuvres d’artistes et interprètes indépendants, de studios d’enregistrement et d’autres créateurs de contenu.",
+    "content6": "Le site ne doit pas contenir de contenu pour adultes ou à caractère sexuellement provocant, ni de noms de catégories pour adultes."
+  },
+  "soon": "Cette page sera bientôt complétée."
+}

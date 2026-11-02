@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "title": "ScroogeFrog — Traitement de données"
+  },
+  "hero": {
+    "title": "Traitement de datasets sur mesure — <br /> protection antifraude par IA adaptée à vos données",
+    "cap": "Nous travaillons au résultat. D’abord le résultat — <br /> ensuite le paiement",
+    "descr": "Envoyez votre dataset (1 M+ lignes) <span>et nous nous occupons du reste</span>. Nos experts entraînent un modèle d’IA dédié sur vos données pour révéler les schémas de faux visiteurs dans votre situation",
+    "col1": "Fonctionne avec des données publicitaires brutes : impressions, clics, conversions",
+    "col2": "Un modèle d’IA conçu rien que pour vous",
+    "col3": "Pour les agences, les régies et les spécialistes du marketing à la performance",
+    "col4": "Aucun frais initial : paiement uniquement après résultats"
+  },
+  "why": {
+    "title": "Pourquoi choisir notre traitement de données ?",
+    "label": "Nous ne devinons pas — nous travaillons avec vos données de trafic réelles pour créer une vraie valeur business",
+    "item1": {
+      "cap": "Modèle d’IA individuel",
+      "descr": "Conçu et entraîné sur vos données — pas un modèle générique"
+    },
+    "item2": {
+      "cap": "Phase pilote gratuite",
+      "descr": "Vérifiez la valeur sans frais avant d’aller plus loin"
+    },
+    "item3": {
+      "cap": "Confidentialité garantie",
+      "descr": "NDA en premier pour que vos données restent protégées"
+    },
+    "item4": {
+      "cap": "Transparent et sans risque",
+      "descr": "Pas de résultat ? Pas de paiement. Pas de petites lignes"
+    },
+    "item5": {
+      "cap": "Accompagnement expert",
+      "descr": "Toutes consultations marketing et techniques"
+    }
+  },
+  "work": {
+    "title": "Notre méthode : simple, transparente, efficace",
+    "step1": {
+      "cap": "Consultation initiale",
+      "descr": "Nous commençons en toute confidentialité"
+    },
+    "step2": {
+      "cap": "Envoi du dataset",
+      "descr": "Vous fournissez les données structurées à analyser (impressions, clics ou conversions avec le plus de paramètres possible)"
+    },
+    "step3": {
+      "cap": "Validation de faisabilité",
+      "descr": "Nous examinons les données et confirmons si nous pouvons les traiter"
+    },
+    "step4": {
+      "cap": "Marquage et correspondance des colonnes",
+      "descr": "Nous alignons vos données sur les standards de nos modèles"
+    },
+    "step5": {
+      "cap": "Entraînement du modèle",
+      "descr": "Notre équipe conçoit et entraîne votre modèle d’IA sur mesure"
+    },
+    "step6": {
+      "cap": "Livraison des résultats",
+      "descr": "Nous vous remettons un rapport sur toutes les données envoyées, regroupées par valeurs de colonnes, avec le taux de fraude pour chaque valeur"
+    },
+    "step7": {
+      "cap": "Validation client",
+      "descr": "Vous examinez et validez le résultat"
+    },
+    "step8": {
+      "cap": "Accord sur le prix et le volume",
+      "descr": "Uniquement si le pilote vous satisfait"
+    },
+    "step9": {
+      "cap": "Intégration",
+      "descr": "Nous mettons en place la livraison finale et le support"
+    },
+    "step10": {
+      "cap": "Début de la collaboration",
+      "descr": "Évolutive, reproductible, orientée performance"
+    },
+    "stepLabel": "Étape"
+  }
+}

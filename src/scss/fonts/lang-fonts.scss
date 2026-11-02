@@ -1,0 +1,14 @@
+// Шрифт для украинского: в Poppins нет кириллицы — вся страница на Montserrat
+// Файлы копирует задача fontsLang (gulp/tasks/fonts.js). Шрифт разбит по unicode-range,
+// поэтому браузер скачивает только нужные куски и только на страницах, где он применяется
+// Японский шрифт — отдельным файлом fonts-ja.scss (подключается только на /ja/)
+@import "../../../node_modules/@fontsource-variable/montserrat/index";
+
+html:lang(uk) {
+	body,
+	input,
+	button,
+	textarea {
+		font-family: "Montserrat Variable", sans-serif;
+	}
+}

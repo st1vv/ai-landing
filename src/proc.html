@@ -1,116 +1,22 @@
 <!doctype html>
-<html lang="en">
-  @@include('html/head.html', { "title":"ScroogeFrog Dataset Processor" })
+<html lang="{{lang}}">
+  @@include('html/head.html', { "title":"{{t:proc.meta.title}}" })
 
   <body>
     <div class="wrapper">
-      <header class="header" data-da=".page, 992, 0">
-        <div class="header__top top-header" data-lp>
-          <div class="top-header__container">
-            <a class="top-header__descr" href="#offer"
-              >USE YOUR AD BUDGET MORE WISELY</a
-            >
-          </div>
-        </div>
-        <div class="header__bottom bottom-header" data-lp>
-          <div class="bottom-header__container">
-            <div class="bottom-header__wrapper" data-spollers>
-              <a class="bottom-header__logo" href="/">
-                <img
-                  src="@img/logo.svg"
-                  width="192"
-                  height="43"
-                  alt="ScroogeFrog AI Antifraud logotype"
-                />
-              </a>
-              <!-- <div class="producthunt__wrap">
-                <a
-                  href="https://www.producthunt.com/products/scroogefrog-ai-antifraud?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-scroogefrog-ai-antifraud-2"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  ><img
-                    alt="ScroogeFrog AI Antifraud  - AI ad fraud detection that protects your marketing budget  | Product Hunt"
-                    width="250"
-                    height="54"
-                    class="producthunt__logo"
-                    src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1285122&amp;theme=dark&amp;t=1792399565284"
-                /></a>
-              </div> -->
-              <button
-                class="bottom-header__icon icon-menu"
-                data-spoller="992,max"
-                type="button"
-                aria-label="Open menu"
-              >
-                <span></span>
-              </button>
-              <div class="bottom-header__menu menu">
-                <nav class="menu__body">
-                  <ul class="menu__list">
-                    <!-- <li class="menu__item producthunt__menu">
-                      <a
-                        href="https://www.producthunt.com/products/scroogefrog-ai-antifraud?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-scroogefrog-ai-antifraud-2"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        ><img
-                          alt="ScroogeFrog AI Antifraud  - AI ad fraud detection that protects your marketing budget  | Product Hunt"
-                          width="250"
-                          height="54"
-                          class="producthunt__logo"
-                          src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1285122&amp;theme=dark&amp;t=1792399565284"
-                      /></a>
-                    </li> -->
-                    <li class="menu__item">
-                      <a class="menu__link" href="plans.html#plans"
-                        >Subscription plans</a
-                      >
-                    </li>
-                    <li class="menu__item">
-                      <a class="menu__link" href="google-ads-refund.html">Google Ads Refund</a>
-                    </li>
-                    <li class="menu__item">
-                      <a class="menu__link menu__link_current" href=""
-                        >Dataset processor</a
-                      >
-                    </li>
-                    <li class="menu__item">
-                      <a class="menu__link" href="faq.html">FAQ</a>
-                    </li>
-                    <!-- <li class="menu__item">
-                      <a class="menu__link" href="#offer">Contact us</a>
-                    </li> -->
-                  </ul>
-
-                  <a
-                    class="btn-green menu__login btn_login_link"
-                    href="https://dashboard.scroogefrog.ai/signup"
-                    target="_blank"
-                  >
-                    <span class="menu__login_sign-up">Sign Up / Sign In</span>
-                  </a>
-                </nav>
-              </div>
-            </div>
-          </div>
-        </div>
-      </header>
+      @@include('html/header.html')
       <main class="page">
         <div class="hero-proc">
           <div class="hero-proc__container">
             <div class="hero-proc__left">
               <div class="hero-proc__title">
-                Custom Dataset Processor – <br />
-                AI-Powered Ad Fraud Protection Tailored to Your Data
+                {{t:proc.hero.title}}
               </div>
               <div class="hero-proc__cap">
-                We work for results. First the result – <br />
-                then the payment
+                {{t:proc.hero.cap}}
               </div>
               <div class="hero-proc__descr">
-                Upload your dataset (1M+ rows)
-                <span>and let us do the rest</span>. Our experts train a
-                dedicated AI model based on your specific data to uncover
-                patterns of fake visitors in the situation
+                {{t:proc.hero.descr}}
               </div>
             </div>
             <ul class="hero-proc__cols">
@@ -119,7 +25,7 @@
                   <img src="@img/proc/1.svg" width="30" height="30" alt="" />
                 </div>
                 <div class="hero-proc-col__descr">
-                  Works with raw ad data: impressions, clicks, conversions
+                  {{t:proc.hero.col1}}
                 </div>
               </li>
               <li class="hero-proc-col">
@@ -127,7 +33,7 @@
                   <img src="@img/proc/2.svg" width="30" height="30" alt="" />
                 </div>
                 <div class="hero-proc-col__descr">
-                  Tailored AI model built just for you
+                  {{t:proc.hero.col2}}
                 </div>
               </li>
               <li class="hero-proc-col">
@@ -135,7 +41,7 @@
                   <img src="@img/proc/3.svg" width="30" height="30" alt="" />
                 </div>
                 <div class="hero-proc-col__descr">
-                  Built for agencies, networks, and performance marketers
+                  {{t:proc.hero.col3}}
                 </div>
               </li>
               <li class="hero-proc-col">
@@ -143,7 +49,7 @@
                   <img src="@img/proc/4.svg" width="30" height="30" alt="" />
                 </div>
                 <div class="hero-proc-col__descr">
-                  No upfront cost: payment only after results
+                  {{t:proc.hero.col4}}
                 </div>
               </li>
             </ul>
@@ -152,11 +58,10 @@
         <section class="why-our" id="why-our">
           <div class="why-our__container">
             <h2 class="why-our__title title">
-              Why Choose Our Dataset Processor?
+              {{t:proc.why.title}}
             </h2>
             <div class="why-our__label">
-              We don’t guess – we work with your actual traffic data to deliver
-              real business value
+              {{t:proc.why.label}}
             </div>
             <ul class="why-our__cols">
               <li class="why-our-col">
@@ -170,10 +75,10 @@
                       alt=""
                     />
                   </div>
-                  <div class="why-our-col__cap">Individual AI Model</div>
+                  <div class="why-our-col__cap">{{t:proc.why.item1.cap}}</div>
                 </div>
                 <div class="why-our-col__descr">
-                  Custom-built and trained on your data — not general
+                  {{t:proc.why.item1.descr}}
                 </div>
               </li>
               <li class="why-our-col">
@@ -191,10 +96,10 @@
                       />
                     </svg>
                   </div>
-                  <div class="why-our-col__cap">Free Pilot Stage</div>
+                  <div class="why-our-col__cap">{{t:proc.why.item2.cap}}</div>
                 </div>
                 <div class="why-our-col__descr">
-                  Validate the value at no cost before moving forward
+                  {{t:proc.why.item2.descr}}
                 </div>
               </li>
               <li class="why-our-col">
@@ -212,10 +117,10 @@
                       />
                     </svg>
                   </div>
-                  <div class="why-our-col__cap">Guaranteed Confidentiality</div>
+                  <div class="why-our-col__cap">{{t:proc.why.item3.cap}}</div>
                 </div>
                 <div class="why-our-col__descr">
-                  NDA-first approach to ensure your data stays protected
+                  {{t:proc.why.item3.descr}}
                 </div>
               </li>
               <li class="why-our-col">
@@ -233,10 +138,10 @@
                       />
                     </svg>
                   </div>
-                  <div class="why-our-col__cap">Transparent & Risk-Free</div>
+                  <div class="why-our-col__cap">{{t:proc.why.item4.cap}}</div>
                 </div>
                 <div class="why-our-col__descr">
-                  No results? No payment. No small print
+                  {{t:proc.why.item4.descr}}
                 </div>
               </li>
               <li class="why-our-col">
@@ -254,10 +159,10 @@
                       />
                     </svg>
                   </div>
-                  <div class="why-our-col__cap">Expert Guidance & Support</div>
+                  <div class="why-our-col__cap">{{t:proc.why.item5.cap}}</div>
                 </div>
                 <div class="why-our-col__descr">
-                  Any marketing and tech consultations
+                  {{t:proc.why.item5.descr}}
                 </div>
               </li>
             </ul>
@@ -266,7 +171,7 @@
         <section class="we-work">
           <div class="we-work__container">
             <h2 class="we-work__title">
-              How We Work: Simple, Transparent, Efficient
+              {{t:proc.work.title}}
             </h2>
             <ul class="we-work__cols">
               <li class="we-work-col">
@@ -283,10 +188,10 @@
                   </div>
                 </div>
                 <div class="we-work-col__right">
-                  <span class="we-work-col__step">Step 1</span>
-                  <div class="we-work-col__cap">Initial consultation</div>
+                  <span class="we-work-col__step">{{t:proc.work.stepLabel}} 1</span>
+                  <div class="we-work-col__cap">{{t:proc.work.step1.cap}}</div>
                   <div class="we-work-col__descr">
-                    We start with full confidentiality
+                    {{t:proc.work.step1.descr}}
                   </div>
                 </div>
               </li>
@@ -304,12 +209,10 @@
                   </div>
                 </div>
                 <div class="we-work-col__right">
-                  <span class="we-work-col__step">Step 2</span>
-                  <div class="we-work-col__cap">Dataset Submission</div>
+                  <span class="we-work-col__step">{{t:proc.work.stepLabel}} 2</span>
+                  <div class="we-work-col__cap">{{t:proc.work.step2.cap}}</div>
                   <div class="we-work-col__descr">
-                    You provide structured data that should be analysed
-                    (impressions, clicks or conversions with as many parameters
-                    as you can collect)
+                    {{t:proc.work.step2.descr}}
                   </div>
                 </div>
               </li>
@@ -327,10 +230,10 @@
                   </div>
                 </div>
                 <div class="we-work-col__right">
-                  <span class="we-work-col__step">Step 3</span>
-                  <div class="we-work-col__cap">Feasibility Validation</div>
+                  <span class="we-work-col__step">{{t:proc.work.stepLabel}} 3</span>
+                  <div class="we-work-col__cap">{{t:proc.work.step3.cap}}</div>
                   <div class="we-work-col__descr">
-                    We review and confirm if we can take it into work
+                    {{t:proc.work.step3.descr}}
                   </div>
                 </div>
               </li>
@@ -348,10 +251,10 @@
                   </div>
                 </div>
                 <div class="we-work-col__right">
-                  <span class="we-work-col__step">Step 4</span>
-                  <div class="we-work-col__cap">Column Marking & Matching</div>
+                  <span class="we-work-col__step">{{t:proc.work.stepLabel}} 4</span>
+                  <div class="we-work-col__cap">{{t:proc.work.step4.cap}}</div>
                   <div class="we-work-col__descr">
-                    We align your data to our models standards
+                    {{t:proc.work.step4.descr}}
                   </div>
                 </div>
               </li>
@@ -369,10 +272,10 @@
                   </div>
                 </div>
                 <div class="we-work-col__right">
-                  <span class="we-work-col__step">Step 5</span>
-                  <div class="we-work-col__cap">Model Training</div>
+                  <span class="we-work-col__step">{{t:proc.work.stepLabel}} 5</span>
+                  <div class="we-work-col__cap">{{t:proc.work.step5.cap}}</div>
                   <div class="we-work-col__descr">
-                    Our team builds and trains your custom AI model
+                    {{t:proc.work.step5.descr}}
                   </div>
                 </div>
               </li>
@@ -390,11 +293,10 @@
                   </div>
                 </div>
                 <div class="we-work-col__right">
-                  <span class="we-work-col__step">Step 6</span>
-                  <div class="we-work-col__cap">Result Delivery</div>
+                  <span class="we-work-col__step">{{t:proc.work.stepLabel}} 6</span>
+                  <div class="we-work-col__cap">{{t:proc.work.step6.cap}}</div>
                   <div class="we-work-col__descr">
-                    We provide you a report about all the data you sent grouped
-                    by values from columns with fraud percentage for each value
+                    {{t:proc.work.step6.descr}}
                   </div>
                 </div>
               </li>
@@ -412,10 +314,10 @@
                   </div>
                 </div>
                 <div class="we-work-col__right">
-                  <span class="we-work-col__step">Step 7</span>
-                  <div class="we-work-col__cap">Client Approval</div>
+                  <span class="we-work-col__step">{{t:proc.work.stepLabel}} 7</span>
+                  <div class="we-work-col__cap">{{t:proc.work.step7.cap}}</div>
                   <div class="we-work-col__descr">
-                    You review and approve the outcome
+                    {{t:proc.work.step7.descr}}
                   </div>
                 </div>
               </li>
@@ -433,10 +335,10 @@
                   </div>
                 </div>
                 <div class="we-work-col__right">
-                  <span class="we-work-col__step">Step 8</span>
-                  <div class="we-work-col__cap">Pricing & Volume Agreement</div>
+                  <span class="we-work-col__step">{{t:proc.work.stepLabel}} 8</span>
+                  <div class="we-work-col__cap">{{t:proc.work.step8.cap}}</div>
                   <div class="we-work-col__descr">
-                    Only after you're happy with the pilot
+                    {{t:proc.work.step8.descr}}
                   </div>
                 </div>
               </li>
@@ -454,10 +356,10 @@
                   </div>
                 </div>
                 <div class="we-work-col__right">
-                  <span class="we-work-col__step">Step 9</span>
-                  <div class="we-work-col__cap">Integration</div>
+                  <span class="we-work-col__step">{{t:proc.work.stepLabel}} 9</span>
+                  <div class="we-work-col__cap">{{t:proc.work.step9.cap}}</div>
                   <div class="we-work-col__descr">
-                    We set up final delivery and support structures
+                    {{t:proc.work.step9.descr}}
                   </div>
                 </div>
               </li>
@@ -475,10 +377,10 @@
                   </div>
                 </div>
                 <div class="we-work-col__right">
-                  <span class="we-work-col__step">Step 10</span>
-                  <div class="we-work-col__cap">Long-Term Work Begins</div>
+                  <span class="we-work-col__step">{{t:proc.work.stepLabel}} 10</span>
+                  <div class="we-work-col__cap">{{t:proc.work.step10.cap}}</div>
                   <div class="we-work-col__descr">
-                    Scalable, repeatable, performance-driven
+                    {{t:proc.work.step10.descr}}
                   </div>
                 </div>
               </li>
@@ -540,10 +442,10 @@
           </div>
         </section> -->
       </main>
-      @@include('html/footer.html')
+      @@include('html/footer.html') @@include('html/cookie.html')
     </div>
 
-    @@include('html/popup.html') @@include('html/js.html')
+    @@include('html/cookie-popup.html') @@include('html/popup.html')
     @@include('html/js.html')
   </body>
 </html>

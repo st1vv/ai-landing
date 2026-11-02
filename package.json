@@ -16,6 +16,8 @@
 		"swiper": "latest"
 	},
 	"devDependencies": {
+		"@fontsource-variable/montserrat": "5.3.0",
+		"@fontsource-variable/noto-sans-jp": "5.3.1",
 		"browser-sync": "latest",
 		"del": "latest",
 		"gulp": "latest",

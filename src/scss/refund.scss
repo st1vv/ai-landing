@@ -566,10 +566,15 @@ $refundMuted: rgba(255, 255, 255, 0.7);
 		align-items: stretch;
 		padding-right: rem(30);
 		.calc-card__title {
-			text-align: left;
+			text-align: center;
 			white-space: nowrap;
 			@media (max-width: em(389.98)) {
 				white-space: normal;
+			}
+			// В других языках текст длиннее — в одну строку не помещается
+			html:not(:lang(en)) & {
+				white-space: normal;
+				text-wrap: balance;
 			}
 		}
 		.calc-card__value {
