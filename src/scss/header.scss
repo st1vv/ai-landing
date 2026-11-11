@@ -202,6 +202,7 @@
 	}
 
 	&__login {
+		white-space: nowrap;
 		font-weight: 500;
 		font-size: rem(16);
 		color: #fff;
@@ -217,6 +218,13 @@
 
 		&_sign-up {
 			display: inline;
+		}
+
+		// На узких десктопах — только «Sign Up», чтобы рядом с меню поместился бейдж Product Hunt
+		&_sign-in {
+			@media (min-width: $tablet) and (max-width: em(1199.98)) {
+				display: none;
+			}
 		}
 
 		@media (any-hover: hover) {
@@ -306,6 +314,7 @@
 		font-size: rem(16);
 		transition: all 0.3s ease 0s;
 		font-weight: 500;
+		white-space: nowrap;
 
 		@media (max-width: $pc) {
 			font-size: rem(15);
@@ -333,11 +342,15 @@
 
 .producthunt {
 	&__logo {
-		width: 200px;
+		width: 150px;
 		height: auto;
 
 		@media (max-width: $pc) {
-			width: 140px;
+			width: 120px;
+		}
+
+		@media (min-width: $tablet) and (max-width: em(1099.98)) {
+			width: 100px;
 		}
 
 		@media (max-width: $tablet) {
@@ -359,6 +372,9 @@
 
 		@media (min-width: $tablet) {
 			display: block;
+			flex-shrink: 0;
+			margin-right: rem(15);
 		}
+
 	}
 }
