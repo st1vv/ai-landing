@@ -463,26 +463,22 @@
 		}
 
 		@media (max-width: $tablet) {
-			width: 200px;
-		}
-	}
-
-	&__menu {
-		display: list-item;
-
-		@media (min-width: $tablet) {
-			display: none;
+			width: 120px;
 		}
 
+		@media (max-width: $mobileSmall) {
+			width: 100px;
+		}
 	}
 
 	&__wrap {
-		display: none;
+		flex-shrink: 0;
+		margin-right: rem(15);
 
-		@media (min-width: $tablet) {
-			display: block;
-			flex-shrink: 0;
-			margin-right: rem(15);
+		// На мобильном бейдж в шапке рядом с логотипом, а не в меню
+		@media (max-width: $tablet) {
+			display: flex;
+			margin: 0 0 0 rem(15);
 		}
 
 		// На узких десктопах рядом с меню и переключателем языков бейдж не помещается
