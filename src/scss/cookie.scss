@@ -59,12 +59,12 @@
 
 .cookie-banner-btns {
     display: flex;
-    flex-wrap: wrap; // в переводах кнопки длиннее и в одну строку на мобильном не помещаются
     align-items: center;
     gap: 5px;
 
     @media (max-width: $tablet) {
         justify-content: center;
+        flex-wrap: wrap; // в переводах кнопки длиннее и в одну строку на мобильном не помещаются
     }
 }
 

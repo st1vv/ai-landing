@@ -11,7 +11,8 @@
       "proc": "Dataset processor",
       "faq": "FAQ"
     },
-    "login": "Sign Up / Sign In"
+    "signUp": "Sign Up",
+    "signIn": "Sign In"
   },
   "footer": {
     "rights": "All rights reserved.",

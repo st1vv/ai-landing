@@ -7,11 +7,12 @@
     "openMenu": "Відкрити меню",
     "menu": {
       "plans": "Тарифи",
-      "refund": "Повернення коштів Google Ads",
+      "refund": "Повернення Google Ads",
       "proc": "Обробка датасетів",
       "faq": "FAQ"
     },
-    "login": "Реєстрація / Вхід"
+    "signUp": "Реєстрація",
+    "signIn": "Вхід"
   },
   "footer": {
     "rights": "Усі права захищено.",

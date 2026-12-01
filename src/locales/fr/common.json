@@ -11,7 +11,8 @@
       "proc": "Datasets",
       "faq": "FAQ"
     },
-    "login": "Inscription / Connexion"
+    "signUp": "Inscription",
+    "signIn": "Connexion"
   },
   "footer": {
     "rights": "Tous droits réservés.",

@@ -11,7 +11,8 @@
       "proc": "Datensatz-Analyse",
       "faq": "FAQ"
     },
-    "login": "Registrieren / Login"
+    "signUp": "Registrieren",
+    "signIn": "Login"
   },
   "footer": {
     "rights": "Alle Rechte vorbehalten.",
